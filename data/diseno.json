@@ -1,9 +1,8 @@
 {
   "fuente_titulos": "Bricolage Grotesque",
-  "fuente_texto": "Newsreader",
+  "fuente_texto": "Inter",
   "tamano_texto": 18,
   "tamano_titulos": 100,
-  "color_fondo": "",
-  "color_texto": "",
-  "color_mapa": ""
+  "color_fondo": "#e5dfd1",
+  "color_texto": "#43301c"
 }
