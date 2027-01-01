@@ -1,0 +1,67 @@
+media:
+  input: img
+  output: img
+content:
+  - name: proyectos
+    label: Proyectos
+    type: file
+    path: data/proyectos.json
+    list: true
+    fields:
+      - { name: id, label: 'Identificador (único, sin espacios)', type: string }
+      - { name: titulo, label: 'Título', type: string }
+      - { name: titulo_en, label: 'Título en inglés', type: string }
+      - name: categoria
+        label: Categorías
+        type: select
+        options:
+          multiple: true
+          values:
+            - { value: '1', label: 'Interiorismo' }
+            - { value: '2', label: 'Arquitectura' }
+            - { value: '3', label: 'Urbanismo' }
+            - { value: '4', label: 'Paisajismo' }
+            - { value: '5', label: 'Visualización' }
+      - { name: lugar, label: 'Lugar', type: string }
+      - { name: anio, label: 'Año', type: string }
+      - { name: descripcion, label: 'Descripción', type: text }
+      - { name: descripcion_en, label: 'Descripción en inglés', type: text }
+      - { name: superficie, label: 'Superficie', type: string }
+      - { name: cliente, label: 'Cliente', type: string }
+      - { name: equipo, label: 'Equipo', type: string }
+      - { name: lat, label: 'Latitud', type: number }
+      - { name: lon, label: 'Longitud', type: number }
+      - { name: portada, label: 'Portada', type: image }
+      - { name: galeria, label: 'Galería', type: image, list: true }
+  - name: textos
+    label: Textos y contacto
+    type: file
+    path: data/textos.json
+    fields:
+      - name: es
+        label: 'Español'
+        type: object
+        fields:
+          - { name: presentacion, type: text }
+          - { name: estudio, type: text }
+          - { name: filosofia, type: text }
+          - { name: nombre, type: string }
+          - { name: cargo, type: string }
+          - { name: bio, type: text }
+      - name: en
+        label: 'Inglés'
+        type: object
+        fields:
+          - { name: presentacion, type: text }
+          - { name: estudio, type: text }
+          - { name: filosofia, type: text }
+          - { name: nombre, type: string }
+          - { name: cargo, type: string }
+          - { name: bio, type: text }
+      - name: contacto
+        label: 'Contacto'
+        type: object
+        fields:
+          - { name: correo, type: string }
+          - { name: telefono, type: string }
+          - { name: linkedin, type: string }

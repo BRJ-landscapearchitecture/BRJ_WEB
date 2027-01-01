@@ -1,0 +1,139 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BRJ Arquitectura</title>
+<meta name="claude:search" content="Prototipo de web para un estudio de arquitectura, interiorismo, paisaje y urbanismo. Permite ver proyectos provisionales, filtrarlos por categoría y explorarlos en un mapa del mundo. Estética editorial en tonos piedra y arena.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#d9d1c3;--ink:#191612;--sand:#c2ad8c;--stone:#a59d90;--brown:#6b5343;--land:#b9a88d;--fd:"Bricolage Grotesque",sans-serif;--fb:"Newsreader",Georgia,serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#211d18;--ink:#e6ded0;--land:#5b4d3d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#211d18;--ink:#e6ded0;--land:#5b4d3d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:1.1rem/1.6 var(--fb)}
+a{color:inherit;text-decoration:none}h1,h2,h3,nav,button{font-family:var(--fd)}
+h1{font-size:clamp(3rem,11vw,10rem);line-height:.9;font-weight:300;letter-spacing:-.04em}h2{font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1;margin-bottom:1.5rem}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;padding:1rem 4vw;border-bottom:1px solid}nav a:first-child{margin-right:auto;font-weight:600}
+section{padding:8vh 4vw}
+.pl{display:block;position:relative;background:var(--img,none) center/cover,repeating-radial-gradient(ellipse at var(--p),transparent 0 22px,#1916122e 23px 24px) var(--c);color:#191612;min-height:260px;transition:filter .4s}
+.pl:hover{filter:saturate(.6) brightness(1.08)}.pl span{position:absolute;left:1rem;bottom:.8rem;background:#d9d1c3;padding:.3rem .7rem;font:600 1.2rem var(--fd)}
+.hero{height:72vh;transition:background-color 1s}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:4vw 2vw}.grid>a{grid-column:span 7}.grid>a:nth-child(4n+2){grid-column:span 5;margin-top:12vh}.grid>a:nth-child(4n+3){grid-column:span 4}.grid>a:nth-child(4n){grid-column:span 8}.grid .pl{min-height:46vh}
+#map{height:75vh;border-block:1px solid}
+button{background:none;color:inherit;border:1px solid;padding:.4rem 1rem;cursor:pointer;font-size:1rem}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:4vw}p{max-width:65ch}
+li{list-style:none;border-top:1px solid;padding:1rem 0;font:300 clamp(1.3rem,3vw,2.4rem) var(--fd)}li small{display:block;font:1rem var(--fb)}ul{padding:0}
+input,textarea{display:block;width:100%;background:none;color:inherit;border:0;border-bottom:1px solid;padding:.8rem 0;font:inherit;margin-bottom:1rem}
+@media(max-width:700px){.grid>a{grid-column:1/-1!important;margin-top:0!important}.grid .pl{min-height:34vh}.two{grid-template-columns:1fr}#map{height:60vh}.hero{height:60vh}nav a:first-child{width:100%}}
+.two img{width:100%;align-self:start}
+</style></head><body>
+<nav><a href="#inicio">BRJ Arquitectura</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><button id="lg">English</button></nav>
+<main id="app"></main>
+<script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+<script>if(!window.TEXTOS){
+// Edita solo lo que va entre comillas "..." o `...`. "es" es español y "en" inglés.
+window.CONTACTO = { correo: "borjagmulet@gmail.com", telefono: "+34 604 249 336", linkedin: "https://www.linkedin.com/in/borja-gosálbez-mulet-9b9078378" };
+window.TEXTOS = {
+es: {
+presentacion: `BRJ es un estudio multidisciplinar de arquitectura, con especialidad en urbanismo y paisaje.`,
+estudio: `Fundado en 2027 por Borja G. Mulet.
+
+Con una formación especializada en los proyectos de interiores, que le permite abordarlos con rigor y criterio, se ha especializado en los espacios exteriores, como jardines, patios, terrazas y parques, y en proyectos urbanísticos de gran escala, en los que entra como colaborador o diseñador principal.
+
+Con varios concursos de diseño y urbanismo ganados y finalista en España, otros pendientes de fallo a nivel internacional y varios premios a la excelencia académica, Borja atiende proyectos de interiorismo de vivienda, restaurantes y obra pública, y sobre todo exteriores como jardines, plazas, grandes parques y patios, poniendo como prioridad la funcionalidad del espacio y la experiencia del usuario, y sacando su máximo potencial.`,
+filosofia: `Buscamos plantear el paisaje no como un complemento de la arquitectura, sino como una extensión de esta, una parte inseparable. Interiores y exteriores fundidos en uno solo, transiciones imperceptibles y una sensación constante de sosiego y contacto con la naturaleza.`,
+nombre: "Borja G. Mulet", cargo: "Fundador",
+bio: `Graduado en Arquitectura de Interiores (GDAI). Máster Universitario en Paisaje y Urbanismo por la Universitat Politècnica de València cursado, con el trabajo final pendiente. Colegiado en el CDICV.`
+},
+en: {
+presentacion: `BRJ is a multidisciplinary architecture studio specialising in urbanism and landscape.`,
+estudio: `Founded in 2027 by Borja G. Mulet.
+
+Trained in interior design projects, which he approaches with rigour and judgement, Borja has specialised in outdoor spaces such as gardens, courtyards, terraces and parks, and in large-scale urban projects, which he joins as collaborator or lead designer.
+
+With several design and urbanism competitions won and finalist places in Spain, international entries awaiting results and several academic excellence awards, Borja takes on residential, restaurant and public interiors, and above all outdoor spaces such as gardens, squares, large parks and courtyards, putting function and user experience first and drawing out each space’s full potential.`,
+filosofia: `We see landscape not as a complement to architecture but as an extension of it, an inseparable part. Interior and exterior merge into one, with imperceptible transitions and a constant sense of calm and contact with nature.`,
+nombre: "Borja G. Mulet", cargo: "Founder",
+bio: `Graduate in Interior Architecture (GDAI). Completed the coursework of the Master’s in Landscape and Urbanism at the Universitat Politècnica de València, final thesis pending. Registered member of CDICV.`
+}};
+}</script>
+<script>
+(async()=>{const J=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());const [pr,tx]=await Promise.all([J('data/proyectos.json'),J('data/textos.json')]);const TEXTOS=tx,CONTACTO=tx.contacto;
+
+
+// REEMPLAZAR: todos los proyectos son marcadores, no obras reales.
+let lang=/^es/i.test(navigator.language)?'es':'en';try{lang=localStorage.lang||lang}catch(e){}
+const D=`Proyectos recientes=Recent projects
+Proyectos=Projects
+Proyecto provisional=Placeholder project
+Estudio=Studio
+Servicios=Services
+Contacto=Contact
+Arquitectura, paisaje y ciudad=Architecture, landscape and city
+[Presentación breve del estudio: dos o tres frases sobre qué hacéis, dónde y con qué criterio.]=[Short studio introduction: two or three sentences on what you do, where and how.]
+Interiorismo=Interior design
+Urbanismo y Masterplanning=Urbanism and masterplanning
+Urbanismo y masterplanning=Urbanism and masterplanning
+Paisajismo=Landscape architecture
+Visualización y Renderizado=Visualisation and rendering
+ubicación y año pendientes=location and year to be added
+[Filosofía, metodología y visión de la arquitectura, el paisaje y la ciudad.]=[Philosophy, method and vision of architecture, landscape and city.]
+Fotografía=Photograph
+[Nombre y cargo]=[Name and role]
+[Formación y biografía breve.]=[Education and short biography.]
+Del estudio previo al proyecto de ejecución.=From feasibility study to construction documents.
+Interiores=Interiors
+Espacio, materia, luz y mobiliario.=Space, material, light and furniture.
+Paisaje y espacio público=Landscape and public space
+Jardines, plazas y parques.=Gardens, squares and parks.
+Ordenación y estrategia a escala de barrio y ciudad.=Planning and strategy at neighbourhood and city scale.
+Infraestructura verde=Green infrastructure
+Soluciones basadas en la naturaleza para agua, suelo y clima.=Nature-based solutions for water, soil and climate.
+Modelado y representación=3D modelling and drawing
+Modelos 3D, planos y diagramas.=3D models, plans and diagrams.
+Renders e imagen de proyecto.=Renders and project imagery.
+Visualización=Visualisation
+Arquitectura=Architecture
+[correo@estudio.com]=[email@studio.com]
+[Teléfono]=[Phone]
+[Dirección]=[Address]
+[Redes sociales]=[Social media]
+Nombre=Name
+Consulta o propuesta=Enquiry or proposal
+Abrir en mi correo=Open in my email app
+[Descripción conceptual del proyecto.]=[Project concept.]
+Ubicación=Location
+Año=Year
+Superficie=Area
+Cliente=Client
+Equipo=Team
+pendiente=to be added
+Planos y galería=Drawings and gallery`.split('\n').map(l=>l.split('=')).sort((a,b)=>b[0].length-a[0].length);
+const re=new RegExp(D.map(d=>d[0].replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g'),M=Object.fromEntries(D);
+const tr=t=>lang==='en'?t.replace(re,k=>M[k]):t;
+const navES=document.querySelector('nav').innerHTML;
+function idioma(){const n=document.querySelector('nav');n.innerHTML=navES;const w=document.createTreeWalker(document.body,4);let x;while(x=w.nextNode())if(!x.parentNode.closest('script,[data-no]'))x.data=tr(x.data);
+document.querySelectorAll('[placeholder],[aria-label]').forEach(e=>['placeholder','aria-label'].forEach(a=>{if(e.hasAttribute(a))e.setAttribute(a,tr(e.getAttribute(a)))}));
+document.getElementById('lg').textContent=lang==='en'?'Español':'English';document.documentElement.lang=lang;document.title=tr('BRJ Arquitectura')}
+addEventListener('click',e=>{if(e.target.id==='lg'){lang=lang==='en'?'es':'en';try{localStorage.lang=lang}catch(e){}render()}});
+const C=['Interiorismo','Arquitectura','Urbanismo y Masterplanning','Paisajismo','Visualización y Renderizado'];
+const COL=['#c2ad8c','#a59d90','#a88d74','#a3a188','#b8aa9a'];
+const P=(pr).map((q,i)=>({...q,k:q.id,portada:encodeURI(q.portada||`img/${q.id}.jpg`),id:'p-'+q.id,get t(){return lang==='en'&&q.titulo_en||q.titulo},cs:[].concat(q.categoria).filter(Boolean).map(n=>n-1),get c(){return this.cs[0]??-1},col:COL[i%5],x:q.lon,y:q.lat,lugar:q.lugar,anio:q.anio}));
+const $=s=>document.querySelector(s);let on=new Set,timer,chart;
+const pl=(p,cls='')=>`<a class="pl ${cls}" href="#${p.id}" style="--img:url(${p.portada});--c:${p.col};--p:${20+p.c*17}% ${70-p.c*9}%"><span>${p.t}<br><small>${[p.cs.map(c=>C[c]).join(', '),p.lugar,p.anio].filter(Boolean).join(', ')}</small></span></a>`;
+const grid=a=>`<div class="grid">${a.map(p=>pl(p)).join('')}</div>`;
+const V={
+inicio:()=>`<div id="hero">${pl(P[0],'hero')}</div><section><h1>Arquitectura, paisaje y ciudad</h1><p data-no>${TEXTOS[lang].presentacion}</p></section><div id="map" aria-label="Mapa de proyectos"></div><section><h2>Proyectos recientes</h2>${grid(P.slice(0,6))}</section>`,
+proyectos:()=>`<section><h2>Proyectos</h2><div class="row">${C.map((c,i)=>`<button data-c="${i}" aria-pressed="${on.has(i)}">${c}</button>`).join('')}</div>${grid(P.filter(p=>!on.size||p.cs.some(c=>on.has(c))))}</section>`,
+estudio:()=>{const x=TEXTOS[lang],par=t=>t.split('\n\n').map(q=>`<p>${q}</p><br>`).join('');return `<section class="two"><div><h2>Estudio</h2><div data-no><p>${x.presentacion}</p><br>${par(x.estudio)}${par(x.filosofia)}</div></div><div><div class="pl" style="--img:url(img/equipo.jpg);--c:var(--stone);--p:50% 40%"></div><div data-no><h3>${x.nombre}, ${x.cargo}</h3><p>${x.bio}</p></div></div></section>`},
+servicios:()=>`<section><h2>Servicios</h2><ul>${[['Arquitectura','Del estudio previo al proyecto de ejecución.'],['Interiores','Espacio, materia, luz y mobiliario.'],['Paisaje y espacio público','Jardines, plazas y parques.'],['Urbanismo y masterplanning','Ordenación y estrategia a escala de barrio y ciudad.'],['Infraestructura verde','Soluciones basadas en la naturaleza para agua, suelo y clima.'],['Visualización','Renders e imagen de proyecto.'],['Modelado y representación','Modelos 3D, planos y diagramas.']].map(s=>`<li>${s[0]}<small>${s[1]}</small></li>`).join('')}</ul></section>`,
+contacto:()=>`<section class="two"><div><h2>Contacto</h2><p data-no><a href="mailto:${CONTACTO.correo}">${CONTACTO.correo}</a><br><a href="tel:${CONTACTO.telefono.replace(/ /g,'')}">${CONTACTO.telefono}</a><br><a href="${CONTACTO.linkedin}" target="_blank" rel="noopener">LinkedIn</a></p></div><form id="f"><input name="n" placeholder="Nombre" aria-label="Nombre" required><textarea name="m" rows="5" placeholder="Consulta o propuesta" aria-label="Mensaje" required></textarea><button>Abrir en mi correo</button></form></section>`};
+const ficha=p=>`${pl(p,'hero')}<section class="two"><div><h2>${p.t}</h2><div data-no>${((lang==='en'&&p.descripcion_en)||p.descripcion||'').split('\n').filter(Boolean).map(q=>`<p>${q.replace(/</g,'&lt;')}</p><br>`).join('')}</div></div><ul>${['Ubicación','Año','Superficie','Cliente','Equipo'].map(k=>`<li><small>${k}: ${(k==='Ubicación'?p.lugar:k==='Año'?p.anio:'')||{Superficie:p.superficie,Cliente:p.cliente,Equipo:p.equipo}[k]||'pendiente'}</small></li>`).join('')}</ul></section><section><h2>Planos y galería</h2><div class="two">${(p.galeria&&p.galeria.length?p.galeria:Array.from({length:30},(_,i)=>`img/${p.k}-${i+1}.jpg`)).map(x=>`<img src="${encodeURI(x)}" alt="" onerror="this.remove()">`).join('')}</div></section>`;
+function render(){clearInterval(timer);chart&&chart.dispose();chart=null;const h=location.hash.slice(1)||'inicio',p=P.find(q=>q.id===h);$('#app').innerHTML=p?ficha(p):(V[h]||V.inicio)();idioma();if($('#map'))mapa();
+if($('#hero')&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let i=0;timer=setInterval(()=>{const e=$('#hero');if(!e.matches(':hover')){e.innerHTML=pl(P[i=(i+1)%Math.min(3,P.length)],'hero');idioma()}},6000)}}
+function mapa(){if(!window.echarts)return;const s=getComputedStyle(document.documentElement),v=n=>s.getPropertyValue(n).trim();chart=echarts.init($('#map'));
+chart.setOption({tooltip:{backgroundColor:v('--ink'),textStyle:{color:v('--bg')},formatter:o=>o.data&&o.data.p?`<div style="width:170px;height:100px;background:url(${o.data.p.portada}) center/cover ${o.data.p.col}"></div>${tr(o.data.p.t)}<br>${tr(o.data.p.cs.map(c=>C[c]).join(', '))}`:''},geo:{map:'world',roam:true,scaleLimit:{min:1,max:20},itemStyle:{areaColor:v('--land'),borderColor:v('--bg')},emphasis:{itemStyle:{areaColor:v('--sand')},label:{show:false}}},series:[{type:'scatter',coordinateSystem:'geo',symbolSize:16,itemStyle:{color:v('--ink'),borderColor:v('--bg'),borderWidth:3},data:P.filter(p=>p.x!=null&&p.y!=null).map(p=>({value:[p.x,p.y],p}))}]});
+chart.on('click',o=>{if(o.data&&o.data.p)location.hash=o.data.p.id})}
+addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){const i=+b.dataset.c;on.has(i)?on.delete(i):on.add(i);render()}});
+addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);location.href=`mailto:${CONTACTO.correo}?subject=${encodeURIComponent('Consulta de '+d.get('n'))}&body=${encodeURIComponent(d.get('m'))}`});
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});addEventListener('resize',()=>chart&&chart.resize());render();
+})();
+</script></body></html>
