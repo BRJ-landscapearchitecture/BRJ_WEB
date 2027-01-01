@@ -2,249 +2,149 @@
   {
     "id": "a",
     "titulo": "Renaturalització",
-    "titulo_en": "",
-    "categoria": [],
+    "titulo_en": "Rewilding",
+    "categoria": [
+      "4",
+      "3"
+    ],
     "lugar": "València",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 39.46177848936729,
     "lon": -0.36188057312984356,
-    "portada": "",
-    "galeria": []
+    "portada": "img/Imagen_10.jpg",
+    "galeria": [
+      "img/planta montolivet con personas.jpg.png",
+      "img/AXO EXPLOTADA.png",
+      "img/SECCION MONTOLIVET.png",
+      "img/Imagen_2.jpg",
+      "img/Imagen.jpg"
+    ]
   },
   {
     "id": "b",
     "titulo": "Colegio público en Sofía, Bulgaria",
-    "titulo_en": "",
     "categoria": [
       "2"
     ],
     "lugar": "Sofía",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 42.70211176056129,
-    "lon": 23.312115617049454,
-    "portada": "",
-    "galeria": []
+    "lon": 23.312115617049454
   },
   {
     "id": "c",
     "titulo": "Sota ses oliveres",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Deià",
     "anio": "2026",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 39.747876805301274,
     "lon": 2.6454358287582207,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "d",
     "titulo": "Palacio de Maudes",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Madrid",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 40.4459142445647,
     "lon": -3.701235692670112,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "e",
     "titulo": "Sendas del recuerdo",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Tucumán",
     "anio": "2026",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": -26.75850518847235,
     "lon": -65.21185468216869,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "f",
     "titulo": "Aquora",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Barcelona",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 41.41420777721741,
     "lon": 2.1523281581028995,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "g",
     "titulo": "Sinsentido",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "València",
     "anio": "2024",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 39.479314474888476,
     "lon": -0.3711053003600348,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "h",
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
-    "titulo_en": "",
     "categoria": [
       "4"
     ],
     "lugar": "Madrid",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 40.46581481347314,
-    "lon": -3.6893767387854446,
-    "portada": "",
-    "galeria": []
+    "lon": -3.6893767387854446
   },
   {
     "id": "i",
     "titulo": "Trópico",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Madrid",
     "anio": "2023",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 40.39166155828875,
     "lon": -3.697740298961036,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "j",
     "titulo": "Burgas Park Zone 3",
-    "titulo_en": "",
     "categoria": [
       "4"
     ],
     "lugar": "Burgas",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 42.49745091545701,
-    "lon": 27.472125345374266,
-    "portada": "",
-    "galeria": []
+    "lon": 27.472125345374266
   },
   {
     "id": "k",
     "titulo": "Green Catalyst",
-    "titulo_en": "",
     "categoria": [
       "4"
     ],
     "lugar": "Collegno",
     "anio": "2026",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 45.0822482766518,
-    "lon": 7.5804665853861035,
-    "portada": "",
-    "galeria": []
+    "lon": 7.5804665853861035
   },
   {
     "id": "l",
     "titulo": "Casa SKP",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "California",
     "anio": "2023",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 33.658158054095836,
     "lon": -116.23940328329728,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "m",
     "titulo": "Casa Bétera",
-    "titulo_en": "",
-    "categoria": [],
     "lugar": "Bétera",
     "anio": "2024",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 39.57498122846978,
     "lon": -0.4734931304363893,
-    "portada": "",
-    "galeria": []
+    "categoria": []
   },
   {
     "id": "n",
     "titulo": "Integración paisajística BIC",
-    "titulo_en": "",
     "categoria": [
       "4"
     ],
     "lugar": "València",
     "anio": "2025",
-    "descripcion": "",
-    "descripcion_en": "",
-    "superficie": "",
-    "cliente": "",
-    "equipo": "",
     "lat": 38.94481308383076,
-    "lon": -0.21088201800044684,
-    "portada": "",
-    "galeria": []
+    "lon": -0.21088201800044684
   }
 ]
