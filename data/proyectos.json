@@ -49,34 +49,6 @@
     ]
   },
   {
-    "id": "b",
-    "oculto": true,
-    "titulo": "Colegio público en Sofía",
-    "titulo_en": "Public school in Sofia",
-    "categoria": [
-      "2",
-      "4",
-      "6"
-    ],
-    "lugar": "Sofia, Bulgaria",
-    "anio": "2026",
-    "superficie": "6000 m2/sq m",
-    "cliente": "William Gladstone School",
-    "equipo": "Borja G. Mulet",
-    "lat": 42.70211176056129,
-    "lon": 23.312115617049454,
-    "portada": "img/b0.jpg",
-    "galeria": [
-      "img/b1.jpg",
-      "img/b3.png",
-      "img/b5.jpg",
-      "img/b7.jpg",
-      "img/b6.jpg",
-      "img/b8.jpg",
-      "img/b10.jpg"
-    ]
-  },
-  {
     "id": "h",
     "oculto": false,
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
@@ -102,6 +74,34 @@
       "img/h3.jpg",
       "img/h4.jpg",
       "img/h5.jpg"
+    ]
+  },
+  {
+    "id": "b",
+    "oculto": true,
+    "titulo": "Colegio público en Sofía",
+    "titulo_en": "Public school in Sofia",
+    "categoria": [
+      "2",
+      "4",
+      "6"
+    ],
+    "lugar": "Sofia, Bulgaria",
+    "anio": "2026",
+    "superficie": "6000 m2/sq m",
+    "cliente": "William Gladstone School",
+    "equipo": "Borja G. Mulet",
+    "lat": 42.70211176056129,
+    "lon": 23.312115617049454,
+    "portada": "img/b0.jpg",
+    "galeria": [
+      "img/b1.jpg",
+      "img/b3.png",
+      "img/b5.jpg",
+      "img/b7.jpg",
+      "img/b6.jpg",
+      "img/b8.jpg",
+      "img/b10.jpg"
     ]
   },
   {
