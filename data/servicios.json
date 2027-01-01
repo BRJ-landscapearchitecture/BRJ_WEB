@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Diseño de interiores",
+    "descripcion": "Espacio, materia, luz y mobiliario.",
+    "titulo_en": "Interior design",
+    "descripcion_en": "Space, material, light and furniture."
+  },
+  {
+    "titulo": "Paisajismo y espacio público",
+    "descripcion": "Jardines, patios, terrazas, plazas y parques.",
+    "titulo_en": "Landscape and public space",
+    "descripcion_en": "Gardens, courtyards, terraces, squares and parks."
+  },
+  {
+    "titulo": "Urbanismo y masterplanning",
+    "descripcion": "Diseño y colaboración en proyectos a escala de barrio y ciudad.",
+    "titulo_en": "Urban design and masterplanning",
+    "descripcion_en": "Design and collaboration at neighbourhood and city scale."
+  },
+  {
+    "titulo": "Infraestructura verde",
+    "descripcion": "Soluciones basadas en la naturaleza para agua, suelo y clima.",
+    "titulo_en": "Green infrastructure",
+    "descripcion_en": "Nature-based solutions for water, soil and climate."
+  },
+  {
+    "titulo": "Visualización",
+    "descripcion": "Renders e imagen de proyecto.",
+    "titulo_en": "Visualisation",
+    "descripcion_en": "Renders and project imagery."
+  },
+  {
+    "titulo": "Modelado y representación",
+    "descripcion": "Modelos 3D, planos y diagramas.",
+    "titulo_en": "3D modelling and drawing",
+    "descripcion_en": "3D models, plans and diagrams."
+  }
+]
