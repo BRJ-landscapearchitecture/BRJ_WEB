@@ -88,7 +88,16 @@
     "equipo": "Borja G. Mulet",
     "lat": 40.4459142445647,
     "lon": -3.701235692670112,
-    "portada": "img/1.jpg"
+    "portada": "img/d0.jpg",
+    "galeria": [
+      "img/d1.jpg",
+      "img/d2.jpg",
+      "img/d4.jpg",
+      "img/d6.jpg",
+      "img/d8.jpg",
+      "img/d9.jpg",
+      "img/d10.jpg"
+    ]
   },
   {
     "id": "e",
@@ -105,7 +114,15 @@
     "equipo": "Borja G. Mulet",
     "lat": -26.75850518847235,
     "lon": -65.21185468216869,
-    "portada": "img/render_pradera lapachos.jpg"
+    "portada": "img/e0.jpg",
+    "galeria": [
+      "img/e1.jpg",
+      "img/e2.jpg",
+      "img/e3.jpg",
+      "img/e4.jpg",
+      "img/e8.jpg",
+      "img/e7.jpg"
+    ]
   },
   {
     "id": "f",
@@ -120,7 +137,13 @@
     "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
     "lat": 41.41420777721741,
     "lon": 2.1523281581028995,
-    "portada": "img/preciosa.png"
+    "portada": "img/f0.png",
+    "galeria": [
+      "img/f1.jpg",
+      "img/f3.jpg",
+      "img/f4.jpg",
+      "img/f6.jpg"
+    ]
   },
   {
     "id": "g",
@@ -135,14 +158,23 @@
     "cliente": "Universitat Politècnica de València",
     "equipo": "Borja G. Mulet",
     "lat": 39.479314474888476,
-    "lon": -0.3711053003600348
+    "lon": -0.3711053003600348,
+    "portada": "img/g0.png",
+    "galeria": [
+      "img/g1.jpg",
+      "img/g2.jpg",
+      "img/g3.png",
+      "img/g4.png",
+      "img/g5.png",
+      "img/g6.png"
+    ]
   },
   {
     "id": "h",
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
     "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
     "categoria": [
-      "4"
+      "3"
     ],
     "lugar": "Madrid",
     "anio": "2025",
@@ -152,7 +184,16 @@
     "cliente": "Ayuntamiento de Madrid",
     "equipo": "Borja G. Mulet",
     "lat": 40.46581481347314,
-    "lon": -3.6893767387854446
+    "lon": -3.6893767387854446,
+    "portada": "img/h0.jpg",
+    "galeria": [
+      "img/h1.jpg",
+      "img/h1.1.jpg",
+      "img/h2.jpg",
+      "img/h3.jpg",
+      "img/h4.jpg",
+      "img/h5.jpg"
+    ]
   },
   {
     "id": "i",
@@ -163,7 +204,14 @@
     "lugar": "Madrid",
     "anio": "2023",
     "lat": 40.39166155828875,
-    "lon": -3.697740298961036
+    "lon": -3.697740298961036,
+    "portada": "img/i0.png",
+    "galeria": [
+      "img/i1.jpg",
+      "img/i2.png",
+      "img/i3.png",
+      "img/i4.png"
+    ]
   },
   {
     "id": "j",
@@ -175,18 +223,35 @@
     "lugar": "Burgas",
     "anio": "2025",
     "lat": 42.49745091545701,
-    "lon": 27.472125345374266
+    "lon": 27.472125345374266,
+    "portada": "img/j0.jpg",
+    "galeria": [
+      "img/j1.jpg",
+      "img/j2.jpg",
+      "img/j3.jpg",
+      "img/j4.jpg",
+      "img/j5.jpg"
+    ]
   },
   {
     "id": "k",
-    "titulo": "Green Catalyst",
+    "titulo": "Un jardín para sanar",
+    "titulo_en": "Healing Garden: The Green Catalyst",
     "categoria": [
       "4"
     ],
     "lugar": "Collegno",
     "anio": "2026",
     "lat": 45.0822482766518,
-    "lon": 7.5804665853861035
+    "lon": 7.5804665853861035,
+    "portada": "img/k0.jpg",
+    "galeria": [
+      "img/k1.jpg",
+      "img/k2.jpg",
+      "img/k3.jpg",
+      "img/k4.png",
+      "img/k5.png"
+    ]
   },
   {
     "id": "l",
@@ -194,7 +259,7 @@
     "categoria": [
       "5"
     ],
-    "lugar": "California",
+    "lugar": "Palm Springs, California",
     "anio": "2023",
     "lat": 33.658158054095836,
     "lon": -116.23940328329728
@@ -231,7 +296,17 @@
     ],
     "lugar": "València",
     "anio": "2026",
+    "cliente": "Infravision",
+    "equipo": "Borja G. Mulet",
     "lat": 39.439322137981456,
-    "lon": -0.3678774595738891
+    "lon": -0.3678774595738891,
+    "portada": "img/ñ0.jpg",
+    "galeria": [
+      "img/ñ1.jpg",
+      "img/ñ2.jpg",
+      "img/ñ3.jpg",
+      "img/ñ6.jpg",
+      "img/ñ5.jpg"
+    ]
   }
 ]
