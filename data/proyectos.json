@@ -25,13 +25,13 @@
   },
   {
     "id": "b",
-    "titulo": "Colegio público en Sofía, Bulgaria",
-    "titulo_en": "Public school in Sofia, Bulgaria",
+    "titulo": "Colegio público en Sofía",
+    "titulo_en": "Public school in Sofia",
     "categoria": [
       "2",
       "4"
     ],
-    "lugar": "Sofía",
+    "lugar": "Sofia, Bulgaria",
     "anio": "2026",
     "superficie": "6000 m2/sq m",
     "cliente": "William Gladstone School",
@@ -152,17 +152,20 @@
   {
     "id": "i",
     "titulo": "Trópico",
+    "categoria": [
+      "1"
+    ],
     "lugar": "Madrid",
     "anio": "2023",
     "lat": 40.39166155828875,
-    "lon": -3.697740298961036,
-    "categoria": []
+    "lon": -3.697740298961036
   },
   {
     "id": "j",
     "titulo": "Burgas Park Zone 3",
     "categoria": [
-      "4"
+      "2",
+      "3"
     ],
     "lugar": "Burgas",
     "anio": "2025",
@@ -183,30 +186,47 @@
   {
     "id": "l",
     "titulo": "Casa SKP",
+    "categoria": [
+      "5"
+    ],
     "lugar": "California",
     "anio": "2023",
     "lat": 33.658158054095836,
-    "lon": -116.23940328329728,
-    "categoria": []
+    "lon": -116.23940328329728
   },
   {
     "id": "m",
     "titulo": "Casa Bétera",
+    "categoria": [
+      "5"
+    ],
     "lugar": "Bétera",
     "anio": "2024",
     "lat": 39.57498122846978,
-    "lon": -0.4734931304363893,
-    "categoria": []
+    "lon": -0.4734931304363893
   },
   {
     "id": "n",
     "titulo": "Integración paisajística BIC",
     "categoria": [
-      "4"
+      "4",
+      "5"
     ],
-    "lugar": "València",
-    "anio": "2025",
+    "lugar": "Comarca de la Safor, Comunitat Valenciana",
+    "anio": "2025-2026",
     "lat": 38.94481308383076,
     "lon": -0.21088201800044684
+  },
+  {
+    "id": "ñ",
+    "titulo": "Pasarela sur Valencia-Castellar",
+    "titulo_en": "Valencia-Castellar south bridge",
+    "categoria": [
+      "3"
+    ],
+    "lugar": "València",
+    "anio": "2026",
+    "lat": 39.439322137981456,
+    "lon": -0.3678774595738891
   }
 ]
