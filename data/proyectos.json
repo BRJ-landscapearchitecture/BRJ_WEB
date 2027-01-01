@@ -14,13 +14,13 @@
     "equipo": "Borja G. Mulet",
     "lat": 39.46177848936729,
     "lon": -0.36188057312984356,
-    "portada": "img/Imagen_10.jpg",
+    "portada": "img/a0.jpg",
     "galeria": [
-      "img/planta montolivet con personas.jpg.png",
-      "img/AXO EXPLOTADA.png",
-      "img/SECCION MONTOLIVET.png",
-      "img/Imagen_2.jpg",
-      "img/Imagen.jpg"
+      "img/a1.png",
+      "img/a2.png",
+      "img/a3.png",
+      "img/a4.jpg",
+      "img/a5.jpg"
     ]
   },
   {
@@ -38,19 +38,15 @@
     "equipo": "Borja G. Mulet",
     "lat": 42.70211176056129,
     "lon": 23.312115617049454,
-    "portada": "img/PANORAMICA PAISAJE.jpg",
+    "portada": "img/b0.jpg",
     "galeria": [
-      "img/SITE PLAN 1_500 SATURADO.jpg",
-      "img/PLANTA 0 1.300.png",
-      "img/PLANTA 1 1.300.png",
-      "img/PLANTA 2 1.300.png",
-      "img/seccion fugada bioclimatica_page-0001.jpg",
-      "img/conexion vertical.jpg",
-      "img/aula.jpg",
-      "img/PISCINA.jpg",
-      "img/FACHADA1.jpg",
-      "img/PARQUE NIÑOS2.jpg",
-      "img/cancha2.jpg"
+      "img/b1.jpg",
+      "img/b3.png",
+      "img/b5.jpg",
+      "img/b7.jpg",
+      "img/b6.jpg",
+      "img/b8.jpg",
+      "img/b10.jpg"
     ]
   },
   {
@@ -66,7 +62,16 @@
     "cliente": "Mallorca Design Day",
     "equipo": "Borja G. Mulet",
     "lat": 39.747876805301274,
-    "lon": 2.6454358287582207
+    "lon": 2.6454358287582207,
+    "portada": "img/c0.jpg",
+    "galeria": [
+      "img/c1.jpg",
+      "img/c2.jpg",
+      "img/c4.jpg",
+      "img/c5.jpg",
+      "img/c6.jpg",
+      "img/c7.jpg"
+    ]
   },
   {
     "id": "d",
