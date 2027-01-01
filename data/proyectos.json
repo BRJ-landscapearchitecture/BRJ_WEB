@@ -1,11 +1,13 @@
 [
   {
     "id": "a",
+    "oculto": false,
     "titulo": "Renaturalització",
     "titulo_en": "Rewilding",
     "categoria": [
       "4",
-      "3"
+      "3",
+      "6"
     ],
     "lugar": "València",
     "anio": "2025",
@@ -24,12 +26,37 @@
     ]
   },
   {
+    "id": "f",
+    "oculto": false,
+    "titulo": "Aquora",
+    "titulo_en": "Aquora",
+    "categoria": [
+      "4",
+      "6"
+    ],
+    "lugar": "Barcelona",
+    "anio": "2025",
+    "cliente": "Piscina Barcelona",
+    "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
+    "lat": 41.41420777721741,
+    "lon": 2.1523281581028995,
+    "portada": "img/f0.png",
+    "galeria": [
+      "img/f1.jpg",
+      "img/f3.jpg",
+      "img/f4.jpg",
+      "img/f6.jpg"
+    ]
+  },
+  {
     "id": "b",
+    "oculto": true,
     "titulo": "Colegio público en Sofía",
     "titulo_en": "Public school in Sofia",
     "categoria": [
       "2",
-      "4"
+      "4",
+      "6"
     ],
     "lugar": "Sofia, Bulgaria",
     "anio": "2026",
@@ -50,11 +77,41 @@
     ]
   },
   {
+    "id": "h",
+    "oculto": false,
+    "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
+    "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
+    "categoria": [
+      "3",
+      "6"
+    ],
+    "lugar": "Madrid",
+    "anio": "2025",
+    "descripcion": "PROYECTO FINALISTA",
+    "descripcion_en": "FINALIST PROJECT\n\n",
+    "superficie": "40000 m2/sq m",
+    "cliente": "Ayuntamiento de Madrid",
+    "equipo": "Borja G. Mulet",
+    "lat": 40.46581481347314,
+    "lon": -3.6893767387854446,
+    "portada": "img/h0.jpg",
+    "galeria": [
+      "img/h1.jpg",
+      "img/h1.1.jpg",
+      "img/h2.jpg",
+      "img/h3.jpg",
+      "img/h4.jpg",
+      "img/h5.jpg"
+    ]
+  },
+  {
     "id": "c",
+    "oculto": true,
     "titulo": "Sota ses oliveres",
     "titulo_en": "Under the olive trees",
     "categoria": [
-      "4"
+      "4",
+      "6"
     ],
     "lugar": "Deià, Mallorca",
     "anio": "2026",
@@ -75,6 +132,7 @@
   },
   {
     "id": "d",
+    "oculto": false,
     "titulo": "Palacio de Maudes",
     "titulo_en": "Maudes Palace",
     "categoria": [
@@ -101,11 +159,13 @@
   },
   {
     "id": "e",
+    "oculto": false,
     "titulo": "Sendas del Recuerdo",
     "titulo_en": "Flows of Memory",
     "categoria": [
       "3",
-      "4"
+      "4",
+      "6"
     ],
     "lugar": "San Miguel de Tucumán, Argentina",
     "anio": "2026",
@@ -125,28 +185,8 @@
     ]
   },
   {
-    "id": "f",
-    "titulo": "Aquora",
-    "titulo_en": "Aquora",
-    "categoria": [
-      "4"
-    ],
-    "lugar": "Barcelona",
-    "anio": "2025",
-    "cliente": "Piscina Barcelona",
-    "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
-    "lat": 41.41420777721741,
-    "lon": 2.1523281581028995,
-    "portada": "img/f0.png",
-    "galeria": [
-      "img/f1.jpg",
-      "img/f3.jpg",
-      "img/f4.jpg",
-      "img/f6.jpg"
-    ]
-  },
-  {
     "id": "g",
+    "oculto": false,
     "titulo": "Sinsentido",
     "titulo_en": "Nonsense",
     "categoria": [
@@ -170,33 +210,8 @@
     ]
   },
   {
-    "id": "h",
-    "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
-    "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
-    "categoria": [
-      "3"
-    ],
-    "lugar": "Madrid",
-    "anio": "2025",
-    "descripcion": "PROYECTO FINALISTA",
-    "descripcion_en": "FINALIST PROJECT\n\n",
-    "superficie": "40000 m2/sq m",
-    "cliente": "Ayuntamiento de Madrid",
-    "equipo": "Borja G. Mulet",
-    "lat": 40.46581481347314,
-    "lon": -3.6893767387854446,
-    "portada": "img/h0.jpg",
-    "galeria": [
-      "img/h1.jpg",
-      "img/h1.1.jpg",
-      "img/h2.jpg",
-      "img/h3.jpg",
-      "img/h4.jpg",
-      "img/h5.jpg"
-    ]
-  },
-  {
     "id": "i",
+    "oculto": false,
     "titulo": "Trópico: Matadero Madrid",
     "titulo_en": "Tropico: Madrid's Slaughterhouse",
     "categoria": [
@@ -216,14 +231,19 @@
   },
   {
     "id": "j",
+    "oculto": false,
     "titulo": "Burgas Park Zone 3",
     "titulo_en": "Burgas Park Zone 3",
     "categoria": [
       "2",
-      "3"
+      "3",
+      "6"
     ],
     "lugar": "Burgas",
     "anio": "2025",
+    "superficie": "9000 m2/sq m",
+    "cliente": "Ayuntamiento de Burgas/Burgas Municipalty",
+    "equipo": "Borja G. Mulet",
     "lat": 42.49745091545701,
     "lon": 27.472125345374266,
     "portada": "img/j0.jpg",
@@ -237,10 +257,12 @@
   },
   {
     "id": "k",
+    "oculto": false,
     "titulo": "Un jardín para sanar",
     "titulo_en": "Healing Garden: The Green Catalyst",
     "categoria": [
-      "4"
+      "4",
+      "6"
     ],
     "lugar": "Collegno",
     "anio": "2026",
@@ -257,6 +279,7 @@
   },
   {
     "id": "l",
+    "oculto": false,
     "titulo": "Casa SKP",
     "titulo_en": "SKP House",
     "categoria": [
@@ -275,6 +298,7 @@
   },
   {
     "id": "m",
+    "oculto": false,
     "titulo": "Casa Bétera",
     "titulo_en": "Family home in Bétera",
     "categoria": [
@@ -296,6 +320,7 @@
   },
   {
     "id": "n",
+    "oculto": false,
     "titulo": "Integración paisajística BIC",
     "titulo_en": "Landscape integration of 13th century building",
     "categoria": [
@@ -316,10 +341,12 @@
   },
   {
     "id": "ñ",
+    "oculto": false,
     "titulo": "Pasarela sur Valencia-Castellar",
     "titulo_en": "Valencia-Castellar south bridge",
     "categoria": [
-      "3"
+      "3",
+      "6"
     ],
     "lugar": "València",
     "anio": "2026",
