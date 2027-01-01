@@ -12,10 +12,10 @@
     "descripcion_en": "Gardens, courtyards, terraces, squares and parks."
   },
   {
-    "titulo": "Urbanismo y masterplanning",
-    "descripcion": "Diseño y colaboración en proyectos a escala de barrio y ciudad.",
+    "titulo": "Urbanismo y masterplanes",
+    "descripcion": "Diseño y colaboración en proyectos a escala de barrio, ciudad y territorial.",
     "titulo_en": "Urban design and masterplanning",
-    "descripcion_en": "Design and collaboration at neighbourhood and city scale."
+    "descripcion_en": "Design and collaboration at neighbourhood, city and regional scale."
   },
   {
     "titulo": "Infraestructura verde",
@@ -26,8 +26,8 @@
   {
     "titulo": "Visualización",
     "descripcion": "Renders e imagen de proyecto.",
-    "titulo_en": "Visualisation",
-    "descripcion_en": "Renders and project imagery."
+    "titulo_en": "Visualization",
+    "descripcion_en": "Renders, infographics and project imagery."
   },
   {
     "titulo": "Modelado y representación",
