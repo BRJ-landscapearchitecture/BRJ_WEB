@@ -14,43 +14,39 @@
     "equipo": "Borja G. Mulet",
     "lat": 39.46177848936729,
     "lon": -0.36188057312984356,
-    "portada": "img/Imagen_10.jpg",
+    "portada": "img/a0.jpg",
     "galeria": [
-      "img/planta montolivet con personas.jpg.png",
-      "img/AXO EXPLOTADA.png",
-      "img/SECCION MONTOLIVET.png",
-      "img/Imagen_2.jpg",
-      "img/Imagen.jpg"
+      "img/a1.png",
+      "img/a2.png",
+      "img/a3.png",
+      "img/a4.jpg",
+      "img/a5.jpg"
     ]
   },
   {
     "id": "b",
-    "titulo": "Colegio público en Sofía, Bulgaria",
-    "titulo_en": "Public school in Sofia, Bulgaria",
+    "titulo": "Colegio público en Sofía",
+    "titulo_en": "Public school in Sofia",
     "categoria": [
       "2",
       "4"
     ],
-    "lugar": "Sofía",
+    "lugar": "Sofia, Bulgaria",
     "anio": "2026",
     "superficie": "6000 m2/sq m",
     "cliente": "William Gladstone School",
     "equipo": "Borja G. Mulet",
     "lat": 42.70211176056129,
     "lon": 23.312115617049454,
-    "portada": "img/PANORAMICA PAISAJE.jpg",
+    "portada": "img/b0.jpg",
     "galeria": [
-      "img/SITE PLAN 1_500 SATURADO.jpg",
-      "img/PLANTA 0 1.300.png",
-      "img/PLANTA 1 1.300.png",
-      "img/PLANTA 2 1.300.png",
-      "img/seccion fugada bioclimatica_page-0001.jpg",
-      "img/conexion vertical.jpg",
-      "img/aula.jpg",
-      "img/PISCINA.jpg",
-      "img/FACHADA1.jpg",
-      "img/PARQUE NIÑOS2.jpg",
-      "img/cancha2.jpg"
+      "img/b1.jpg",
+      "img/b3.png",
+      "img/b5.jpg",
+      "img/b7.jpg",
+      "img/b6.jpg",
+      "img/b8.jpg",
+      "img/b10.jpg"
     ]
   },
   {
@@ -66,7 +62,16 @@
     "cliente": "Mallorca Design Day",
     "equipo": "Borja G. Mulet",
     "lat": 39.747876805301274,
-    "lon": 2.6454358287582207
+    "lon": 2.6454358287582207,
+    "portada": "img/c0.jpg",
+    "galeria": [
+      "img/c1.jpg",
+      "img/c2.jpg",
+      "img/c4.jpg",
+      "img/c5.jpg",
+      "img/c6.jpg",
+      "img/c7.jpg"
+    ]
   },
   {
     "id": "d",
@@ -83,7 +88,16 @@
     "equipo": "Borja G. Mulet",
     "lat": 40.4459142445647,
     "lon": -3.701235692670112,
-    "portada": "img/1.jpg"
+    "portada": "img/d0.jpg",
+    "galeria": [
+      "img/d1.jpg",
+      "img/d2.jpg",
+      "img/d4.jpg",
+      "img/d6.jpg",
+      "img/d8.jpg",
+      "img/d9.jpg",
+      "img/d10.jpg"
+    ]
   },
   {
     "id": "e",
@@ -100,7 +114,15 @@
     "equipo": "Borja G. Mulet",
     "lat": -26.75850518847235,
     "lon": -65.21185468216869,
-    "portada": "img/render_pradera lapachos.jpg"
+    "portada": "img/e0.jpg",
+    "galeria": [
+      "img/e1.jpg",
+      "img/e2.jpg",
+      "img/e3.jpg",
+      "img/e4.jpg",
+      "img/e8.jpg",
+      "img/e7.jpg"
+    ]
   },
   {
     "id": "f",
@@ -115,7 +137,13 @@
     "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
     "lat": 41.41420777721741,
     "lon": 2.1523281581028995,
-    "portada": "img/preciosa.png"
+    "portada": "img/f0.png",
+    "galeria": [
+      "img/f1.jpg",
+      "img/f3.jpg",
+      "img/f4.jpg",
+      "img/f6.jpg"
+    ]
   },
   {
     "id": "g",
@@ -130,14 +158,23 @@
     "cliente": "Universitat Politècnica de València",
     "equipo": "Borja G. Mulet",
     "lat": 39.479314474888476,
-    "lon": -0.3711053003600348
+    "lon": -0.3711053003600348,
+    "portada": "img/g0.png",
+    "galeria": [
+      "img/g1.jpg",
+      "img/g2.jpg",
+      "img/g3.png",
+      "img/g4.png",
+      "img/g5.png",
+      "img/g6.png"
+    ]
   },
   {
     "id": "h",
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
     "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
     "categoria": [
-      "4"
+      "3"
     ],
     "lugar": "Madrid",
     "anio": "2025",
@@ -147,66 +184,156 @@
     "cliente": "Ayuntamiento de Madrid",
     "equipo": "Borja G. Mulet",
     "lat": 40.46581481347314,
-    "lon": -3.6893767387854446
+    "lon": -3.6893767387854446,
+    "portada": "img/h0.jpg",
+    "galeria": [
+      "img/h1.jpg",
+      "img/h1.1.jpg",
+      "img/h2.jpg",
+      "img/h3.jpg",
+      "img/h4.jpg",
+      "img/h5.jpg"
+    ]
   },
   {
     "id": "i",
-    "titulo": "Trópico",
+    "titulo": "Trópico: Matadero Madrid",
+    "titulo_en": "Tropico: Madrid's Slaughterhouse",
+    "categoria": [
+      "1"
+    ],
     "lugar": "Madrid",
     "anio": "2023",
     "lat": 40.39166155828875,
     "lon": -3.697740298961036,
-    "categoria": []
+    "portada": "img/i0.png",
+    "galeria": [
+      "img/i1.jpg",
+      "img/i2.png",
+      "img/i3.png",
+      "img/i4.png"
+    ]
   },
   {
     "id": "j",
     "titulo": "Burgas Park Zone 3",
+    "titulo_en": "Burgas Park Zone 3",
     "categoria": [
-      "4"
+      "2",
+      "3"
     ],
     "lugar": "Burgas",
     "anio": "2025",
     "lat": 42.49745091545701,
-    "lon": 27.472125345374266
+    "lon": 27.472125345374266,
+    "portada": "img/j0.jpg",
+    "galeria": [
+      "img/j1.jpg",
+      "img/j2.jpg",
+      "img/j3.jpg",
+      "img/j4.jpg",
+      "img/j5.jpg"
+    ]
   },
   {
     "id": "k",
-    "titulo": "Green Catalyst",
+    "titulo": "Un jardín para sanar",
+    "titulo_en": "Healing Garden: The Green Catalyst",
     "categoria": [
       "4"
     ],
     "lugar": "Collegno",
     "anio": "2026",
     "lat": 45.0822482766518,
-    "lon": 7.5804665853861035
+    "lon": 7.5804665853861035,
+    "portada": "img/k0.jpg",
+    "galeria": [
+      "img/k1.jpg",
+      "img/k2.jpg",
+      "img/k3.jpg",
+      "img/k4.png",
+      "img/k5.png"
+    ]
   },
   {
     "id": "l",
     "titulo": "Casa SKP",
-    "lugar": "California",
+    "titulo_en": "SKP House",
+    "categoria": [
+      "5"
+    ],
+    "lugar": "Palm Springs, California",
     "anio": "2023",
     "lat": 33.658158054095836,
     "lon": -116.23940328329728,
-    "categoria": []
+    "portada": "img/l0.png",
+    "galeria": [
+      "img/l1.png",
+      "img/l2.png",
+      "img/l3.png"
+    ]
   },
   {
     "id": "m",
     "titulo": "Casa Bétera",
+    "titulo_en": "Family home in Bétera",
+    "categoria": [
+      "5"
+    ],
     "lugar": "Bétera",
     "anio": "2024",
+    "equipo": "Borja G. Mulet",
     "lat": 39.57498122846978,
     "lon": -0.4734931304363893,
-    "categoria": []
+    "portada": "img/m0.png",
+    "galeria": [
+      "img/m1.png",
+      "img/m2.png",
+      "img/m3.png",
+      "img/m4.png",
+      "img/m5.png"
+    ]
   },
   {
     "id": "n",
     "titulo": "Integración paisajística BIC",
+    "titulo_en": "Landscape integration of 13th century building",
     "categoria": [
-      "4"
+      "4",
+      "5"
+    ],
+    "lugar": "Comarca de la Safor, Comunitat Valenciana",
+    "anio": "2025-2026",
+    "cliente": "Coworking Sorní 25",
+    "equipo": "Borja G. Mulet",
+    "lat": 38.94481308383076,
+    "lon": -0.21088201800044684,
+    "portada": "img/n0.jpg",
+    "galeria": [
+      "img/n1.jpg",
+      "img/n2.jpg"
+    ]
+  },
+  {
+    "id": "ñ",
+    "titulo": "Pasarela sur Valencia-Castellar",
+    "titulo_en": "Valencia-Castellar south bridge",
+    "categoria": [
+      "3"
     ],
     "lugar": "València",
-    "anio": "2025",
-    "lat": 38.94481308383076,
-    "lon": -0.21088201800044684
+    "anio": "2026",
+    "cliente": "Infravision",
+    "equipo": "Borja G. Mulet",
+    "lat": 39.439322137981456,
+    "lon": -0.3678774595738891,
+    "portada": "img/ñ0.jpg",
+    "galeria": [
+      "img/ñ1.jpg",
+      "img/ñ2.jpg",
+      "img/ñ3.jpg",
+      "img/ñ6.jpg",
+      "img/ñ5.jpg"
+    ]
   }
 ]
