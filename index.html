@@ -1,6 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>BRJ Arquitectura</title>
+<title>BRJ Arquitectura del Paisaje</title>
 <meta name="claude:search" content="Prototipo de web para un estudio de arquitectura, interiorismo, paisaje y urbanismo. Permite ver proyectos provisionales, filtrarlos por categoría y explorarlos en un mapa del mundo. Estética editorial en tonos piedra y arena.">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
 <style>
@@ -24,7 +24,7 @@ input,textarea{display:block;width:100%;background:none;color:inherit;border:0;b
 @media(max-width:700px){.grid>a{grid-column:1/-1!important;margin-top:0!important}.grid .pl{min-height:34vh}.two{grid-template-columns:1fr}#map{height:60vh}.hero{height:60vh}nav a:first-child{width:100%}}
 .two img{width:100%;align-self:start}
 </style></head><body>
-<nav><a href="#inicio">BRJ Arquitectura</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><button id="lg">English</button></nav>
+<nav><a href="#inicio">BRJ Arquitectura del Paisaje</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><button id="lg">English</button></nav>
 <main id="app"></main>
 <script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
@@ -61,7 +61,7 @@ bio: `Graduate in Interior Architecture (GDAI). Completed the coursework of the 
 
 // REEMPLAZAR: todos los proyectos son marcadores, no obras reales.
 let lang=/^es/i.test(navigator.language)?'es':'en';try{lang=localStorage.lang||lang}catch(e){}
-const D=`Proyectos recientes=Recent projects
+const D=`BRJ Arquitectura del Paisaje=BRJ Landscape Architecture\nProyectos recientes=Recent projects
 Proyectos=Projects
 Proyecto provisional=Placeholder project
 Estudio=Studio
@@ -112,7 +112,7 @@ const tr=t=>lang==='en'?t.replace(re,k=>M[k]):t;
 const navES=document.querySelector('nav').innerHTML;
 function idioma(){const n=document.querySelector('nav');n.innerHTML=navES;const w=document.createTreeWalker(document.body,4);let x;while(x=w.nextNode())if(!x.parentNode.closest('script,[data-no]'))x.data=tr(x.data);
 document.querySelectorAll('[placeholder],[aria-label]').forEach(e=>['placeholder','aria-label'].forEach(a=>{if(e.hasAttribute(a))e.setAttribute(a,tr(e.getAttribute(a)))}));
-document.getElementById('lg').textContent=lang==='en'?'Español':'English';document.documentElement.lang=lang;document.title=tr('BRJ Arquitectura')}
+document.getElementById('lg').textContent=lang==='en'?'Español':'English';document.documentElement.lang=lang;document.title=tr('BRJ Arquitectura del Paisaje')}
 addEventListener('click',e=>{if(e.target.id==='lg'){lang=lang==='en'?'es':'en';try{localStorage.lang=lang}catch(e){}render()}});
 const C=['Interiorismo','Arquitectura','Urbanismo y Masterplanning','Paisajismo','Visualización y Renderizado'];
 const COL=['#c2ad8c','#a59d90','#a88d74','#a3a188','#b8aa9a'];
