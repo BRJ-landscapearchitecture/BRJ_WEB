@@ -9,6 +9,9 @@
     ],
     "lugar": "València",
     "anio": "2025",
+    "superficie": "4000 m2/sq m",
+    "cliente": "Junta Municipal de Russafa/Ajuntament de València",
+    "equipo": "Borja G. Mulet",
     "lat": 39.46177848936729,
     "lon": -0.36188057312984356,
     "portada": "img/Imagen_10.jpg",
@@ -30,7 +33,7 @@
     ],
     "lugar": "Sofía",
     "anio": "2026",
-    "superficie": "6000 m2",
+    "superficie": "6000 m2/sq m",
     "cliente": "William Gladstone School",
     "equipo": "Borja G. Mulet",
     "lat": 42.70211176056129,
@@ -53,56 +56,96 @@
   {
     "id": "c",
     "titulo": "Sota ses oliveres",
-    "lugar": "Deià",
+    "titulo_en": "Under the olive trees",
+    "categoria": [
+      "4"
+    ],
+    "lugar": "Deià, Mallorca",
     "anio": "2026",
+    "superficie": "14000 m2/sq m",
+    "cliente": "Mallorca Design Day",
+    "equipo": "Borja G. Mulet",
     "lat": 39.747876805301274,
-    "lon": 2.6454358287582207,
-    "categoria": []
+    "lon": 2.6454358287582207
   },
   {
     "id": "d",
     "titulo": "Palacio de Maudes",
+    "titulo_en": "Maudes Palace",
+    "categoria": [
+      "1",
+      "4"
+    ],
     "lugar": "Madrid",
     "anio": "2025",
+    "superficie": "13000 m2/sq m",
+    "cliente": "Universitat Politècnica de València",
+    "equipo": "Borja G. Mulet",
     "lat": 40.4459142445647,
     "lon": -3.701235692670112,
-    "categoria": []
+    "portada": "img/1.jpg"
   },
   {
     "id": "e",
-    "titulo": "Sendas del recuerdo",
-    "lugar": "Tucumán",
+    "titulo": "Sendas del Recuerdo",
+    "titulo_en": "Flows of Memory",
+    "categoria": [
+      "3",
+      "4"
+    ],
+    "lugar": "San Miguel de Tucumán, Argentina",
     "anio": "2026",
+    "superficie": "350 ha",
+    "cliente": "Inspireli & Tucumán municipalty",
+    "equipo": "Borja G. Mulet",
     "lat": -26.75850518847235,
     "lon": -65.21185468216869,
-    "categoria": []
+    "portada": "img/render_pradera lapachos.jpg"
   },
   {
     "id": "f",
     "titulo": "Aquora",
+    "titulo_en": "Aquora",
+    "categoria": [
+      "4"
+    ],
     "lugar": "Barcelona",
     "anio": "2025",
+    "cliente": "Piscina Barcelona",
+    "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
     "lat": 41.41420777721741,
     "lon": 2.1523281581028995,
-    "categoria": []
+    "portada": "img/preciosa.png"
   },
   {
     "id": "g",
     "titulo": "Sinsentido",
+    "titulo_en": "Nonsense",
+    "categoria": [
+      "1"
+    ],
     "lugar": "València",
     "anio": "2024",
+    "superficie": "600",
+    "cliente": "Universitat Politècnica de València",
+    "equipo": "Borja G. Mulet",
     "lat": 39.479314474888476,
-    "lon": -0.3711053003600348,
-    "categoria": []
+    "lon": -0.3711053003600348
   },
   {
     "id": "h",
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
+    "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
     "categoria": [
       "4"
     ],
     "lugar": "Madrid",
     "anio": "2025",
+    "descripcion": "PROYECTO FINALISTA",
+    "descripcion_en": "FINALIST PROJECT\n\n",
+    "superficie": "40000 m2/sq m",
+    "cliente": "Ayuntamiento de Madrid",
+    "equipo": "Borja G. Mulet",
     "lat": 40.46581481347314,
     "lon": -3.6893767387854446
   },
