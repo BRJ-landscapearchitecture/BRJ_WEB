@@ -363,15 +363,5 @@
       "img/o5.jpg",
       "img/o6.jpg"
     ]
-  },
-  {
-    "id": "ww",
-    "oculto": false,
-    "titulo": "supu",
-    "portada": "img/indicadores_vista.png",
-    "galeria": [
-      "img/QBZ727IURJPE3DTRSXAECT2ALM.avif"
-    ],
-    "categoria": []
   }
 ]
