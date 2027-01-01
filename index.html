@@ -9,7 +9,7 @@
 :root[data-theme=dark]{--bg:#211d18;--ink:#e6ded0;--land:#5b4d3d;color-scheme:dark}
 *{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:1.1rem/1.6 var(--fb)}
 a{color:inherit;text-decoration:none}h1,h2,h3,nav,button{font-family:var(--fd)}
-h1{font-size:clamp(3rem,11vw,10rem);line-height:.9;font-weight:300;letter-spacing:-.04em}h2{font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1;margin-bottom:1.5rem}
+h1{font-size:calc(clamp(3rem,11vw,10rem)*var(--ts,1));line-height:.9;font-weight:300;letter-spacing:-.04em}h2{font-size:calc(clamp(2rem,5vw,4rem)*var(--ts,1));font-weight:300;line-height:1;margin-bottom:1.5rem}
 nav{display:flex;flex-wrap:wrap;gap:1.2rem;padding:1rem 4vw;border-bottom:1px solid}nav a:first-child{margin-right:auto;font-weight:600}
 section{padding:8vh 4vw}
 .pl{display:block;position:relative;background:var(--img,none) center/cover,repeating-radial-gradient(ellipse at var(--p),transparent 0 22px,#1916122e 23px 24px) var(--c);color:#191612;min-height:260px;transition:filter .4s}
@@ -57,6 +57,12 @@ bio: `Graduate in Interior Architecture (GDAI). Completed the coursework of the 
 }</script>
 <script>
 (async()=>{const J=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());const [pr,tx]=await Promise.all([J('data/proyectos.json'),J('data/textos.json')]);const TEXTOS=tx,CONTACTO=tx.contacto;
+const d=await J('data/diseno.json').catch(()=>({})),R=document.documentElement.style;
+const W={'Instrument Serif':'','Syne':':wght@400;600','Libre Baskerville':':wght@400;700'};
+for(const [k,v,fb] of [['fuente_titulos','--fd','sans-serif'],['fuente_texto','--fb','serif']]){const f=d[k];if(!f)continue;const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+f.replace(/ /g,'+')+(W[f]??':wght@300;400;600')+'&display=swap';document.head.append(l);R.setProperty(v,`"${f}",${fb}`)}
+for(const [k,v] of [['color_fondo','--bg'],['color_texto','--ink'],['color_mapa','--land']])if(d[k])R.setProperty(v,d[k]);
+if(+d.tamano_texto)document.body.style.fontSize=d.tamano_texto+'px';
+if(+d.tamano_titulos)R.setProperty('--ts',d.tamano_titulos/100);
 
 
 // REEMPLAZAR: todos los proyectos son marcadores, no obras reales.

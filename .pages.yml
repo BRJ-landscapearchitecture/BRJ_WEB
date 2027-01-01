@@ -65,3 +65,43 @@ content:
           - { name: correo, type: string }
           - { name: telefono, type: string }
           - { name: linkedin, type: string }
+  - name: diseno
+    label: Diseño
+    type: file
+    path: data/diseno.json
+    fields:
+      - name: fuente_titulos
+        label: 'Tipografía de títulos'
+        type: select
+        options:
+          values:
+            - 'Bricolage Grotesque'
+            - 'Newsreader'
+            - 'Syne'
+            - 'Inter'
+            - 'Space Grotesk'
+            - 'Manrope'
+            - 'Work Sans'
+            - 'Cormorant Garamond'
+            - 'Instrument Serif'
+            - 'Libre Baskerville'
+      - name: fuente_texto
+        label: 'Tipografía de texto'
+        type: select
+        options:
+          values:
+            - 'Bricolage Grotesque'
+            - 'Newsreader'
+            - 'Syne'
+            - 'Inter'
+            - 'Space Grotesk'
+            - 'Manrope'
+            - 'Work Sans'
+            - 'Cormorant Garamond'
+            - 'Instrument Serif'
+            - 'Libre Baskerville'
+      - { name: tamano_texto, label: 'Tamaño del texto (px, normal 18)', type: number }
+      - { name: tamano_titulos, label: 'Tamaño de títulos (%, normal 100)', type: number }
+      - { name: color_fondo, label: 'Color de fondo (ej. #d9d1c3; vacío = original)', type: string }
+      - { name: color_texto, label: 'Color del texto (ej. #191612)', type: string }
+      - { name: color_mapa, label: 'Color de los países (ej. #b9a88d)', type: string }
