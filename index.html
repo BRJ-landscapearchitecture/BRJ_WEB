@@ -56,7 +56,8 @@ bio: `Graduate in Interior Architecture (GDAI). Completed the coursework of the 
 }};
 }</script>
 <script>
-(async()=>{const J=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());const [pr,tx]=await Promise.all([J('data/proyectos.json'),J('data/textos.json')]);const TEXTOS=tx,CONTACTO=tx.contacto;
+(async()=>{const J=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());const [pr,tx]=await Promise.all([J('data/proyectos.json'),J('data/textos.json')]);pr.splice(0,pr.length,...pr.filter(q=>!q.oculto));
+const TEXTOS=tx,CONTACTO=tx.contacto;
 const SERV=await J('data/servicios.json').catch(()=>[]);
 const d=await J('data/diseno.json').catch(()=>({})),R=document.documentElement.style;
 const W={'Instrument Serif':'','Syne':':wght@400;600','Libre Baskerville':':wght@400;700'};
@@ -68,7 +69,7 @@ if(+d.tamano_titulos)R.setProperty('--ts',d.tamano_titulos/100);
 
 // REEMPLAZAR: todos los proyectos son marcadores, no obras reales.
 let lang=/^es/i.test(navigator.language)?'es':'en';try{lang=localStorage.lang||lang}catch(e){}
-const D=`BRJ Arquitectura del Paisaje=BRJ Landscape Architecture\nProyectos recientes=Recent projects
+const D=`Concursos=Competitions\nBRJ Arquitectura del Paisaje=BRJ Landscape Architecture\nProyectos recientes=Recent projects
 Proyectos=Projects
 Proyecto provisional=Placeholder project
 Estudio=Studio
@@ -121,21 +122,21 @@ function idioma(){const n=document.querySelector('nav');n.innerHTML=navES;const 
 document.querySelectorAll('[placeholder],[aria-label]').forEach(e=>['placeholder','aria-label'].forEach(a=>{if(e.hasAttribute(a))e.setAttribute(a,tr(e.getAttribute(a)))}));
 document.getElementById('lg').textContent=lang==='en'?'Español':'English';document.documentElement.lang=lang;document.title=tr('BRJ Arquitectura del Paisaje')}
 addEventListener('click',e=>{if(e.target.id==='lg'){lang=lang==='en'?'es':'en';try{localStorage.lang=lang}catch(e){}render()}});
-const C=['Interiorismo','Arquitectura','Urbanismo y Masterplanning','Paisajismo','Visualización y Renderizado'];
+const C=['Interiorismo','Arquitectura','Urbanismo y Masterplanning','Paisajismo','Visualización y Renderizado','Concursos'];
 const COL=['#c2ad8c','#a59d90','#a88d74','#a3a188','#b8aa9a'];
 const P=(pr).map((q,i)=>({...q,k:q.id,portada:encodeURI(q.portada||`img/${q.id}.jpg`),id:'p-'+q.id,get t(){return lang==='en'&&q.titulo_en||q.titulo},cs:[].concat(q.categoria).filter(Boolean).map(n=>n-1),get c(){return this.cs[0]??-1},col:COL[i%5],x:q.lon,y:q.lat,lugar:q.lugar,anio:q.anio}));
 const $=s=>document.querySelector(s);let on=new Set,timer,chart;
 const pl=(p,cls='')=>`<a class="pl ${cls}" href="#${p.id}" style="--img:url(${p.portada});--c:${p.col};--p:${20+p.c*17}% ${70-p.c*9}%"><span>${p.t}<br><small>${[p.cs.map(c=>C[c]).join(', '),p.lugar,p.anio].filter(Boolean).join(', ')}</small></span></a>`;
 const grid=a=>`<div class="grid">${a.map(p=>pl(p)).join('')}</div>`;
 const V={
-inicio:()=>`<div id="hero">${pl(P[0],'hero')}</div><section><h1>Interiores, paisaje y ciudad</h1><p data-no>${TEXTOS[lang].presentacion}</p></section><div id="map" aria-label="Mapa de proyectos"></div><section><h2>Proyectos recientes</h2>${grid(P.slice(0,6))}</section>`,
+inicio:()=>`<div id="hero">${P[0]?pl(P[0],'hero'):''}</div><section><h1>Interiores, paisaje y ciudad</h1><p data-no>${TEXTOS[lang].presentacion}</p></section><div id="map" aria-label="Mapa de proyectos"></div><section><h2>Proyectos recientes</h2>${grid(P.slice(0,6))}</section>`,
 proyectos:()=>`<section><h2>Proyectos</h2><div class="row">${C.map((c,i)=>`<button data-c="${i}" aria-pressed="${on.has(i)}">${c}</button>`).join('')}</div>${grid(P.filter(p=>!on.size||p.cs.some(c=>on.has(c))))}</section>`,
 estudio:()=>{const x=TEXTOS[lang],par=t=>t.split('\n\n').map(q=>`<p>${q}</p><br>`).join('');return `<section class="two"><div><h2>Estudio</h2><div data-no><p>${x.presentacion}</p><br>${par(x.estudio)}${par(x.filosofia)}</div></div><div><div class="pl" style="--img:url(img/equipo.jpg);--c:var(--stone);--p:50% 40%"></div><div data-no><h3>${x.nombre}, ${x.cargo}</h3><p>${x.bio}</p></div></div></section>`},
 servicios:()=>`<section><h2>Servicios</h2><ul data-no>${SERV.map(x=>`<li>${(lang==='en'&&x.titulo_en)||x.titulo}<small>${(lang==='en'&&x.descripcion_en)||x.descripcion||''}</small></li>`).join('')}</ul></section>`,
 contacto:()=>`<section class="two"><div><h2>Contacto</h2><p data-no><a href="mailto:${CONTACTO.correo}">${CONTACTO.correo}</a><br><a href="tel:${CONTACTO.telefono.replace(/ /g,'')}">${CONTACTO.telefono}</a><br><a href="${CONTACTO.linkedin}" target="_blank" rel="noopener">LinkedIn</a></p></div><form id="f"><input name="n" placeholder="Nombre" aria-label="Nombre" required><textarea name="m" rows="5" placeholder="Consulta o propuesta" aria-label="Mensaje" required></textarea><button>Abrir en mi correo</button></form></section>`};
 const ficha=p=>`${pl(p,'hero')}<section class="two"><div><h2>${p.t}</h2><div data-no>${((lang==='en'&&p.descripcion_en)||p.descripcion||'').split('\n').filter(Boolean).map(q=>`<p>${q.replace(/</g,'&lt;')}</p><br>`).join('')}</div></div><ul>${['Ubicación','Año','Superficie','Cliente','Equipo'].map(k=>`<li><small>${k}: ${(k==='Ubicación'?p.lugar:k==='Año'?p.anio:'')||{Superficie:p.superficie,Cliente:p.cliente,Equipo:p.equipo}[k]||'pendiente'}</small></li>`).join('')}</ul></section><section><h2>Planos y galería</h2><div class="two">${(p.galeria&&p.galeria.length?p.galeria:Array.from({length:30},(_,i)=>`img/${p.k}-${i+1}.jpg`)).map(x=>`<img src="${encodeURI(x)}" alt="" onerror="this.remove()">`).join('')}</div></section>`;
 function render(){clearInterval(timer);chart&&chart.dispose();chart=null;const h=location.hash.slice(1)||'inicio',p=P.find(q=>q.id===h);$('#app').innerHTML=p?ficha(p):(V[h]||V.inicio)();idioma();if($('#map'))mapa();
-if($('#hero')&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let i=0;timer=setInterval(()=>{const e=$('#hero');if(!e.matches(':hover')){e.innerHTML=pl(P[i=(i+1)%Math.min(3,P.length)],'hero');idioma()}},6000)}}
+if($('#hero')&&P.length&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let i=0;timer=setInterval(()=>{const e=$('#hero');if(!e.matches(':hover')){e.innerHTML=pl(P[i=(i+1)%Math.min(3,P.length)],'hero');idioma()}},6000)}}
 function mapa(){if(!window.echarts)return;const s=getComputedStyle(document.documentElement),v=n=>s.getPropertyValue(n).trim();chart=echarts.init($('#map'));
 chart.setOption({tooltip:{backgroundColor:v('--ink'),textStyle:{color:v('--bg')},formatter:o=>o.data&&o.data.p?`<div style="width:170px;height:100px;background:url(${o.data.p.portada}) center/cover ${o.data.p.col}"></div>${tr(o.data.p.t)}<br>${tr(o.data.p.cs.map(c=>C[c]).join(', '))}`:''},geo:{map:'world',roam:true,scaleLimit:{min:1,max:200},itemStyle:{areaColor:v('--land'),borderColor:v('--bg')},emphasis:{itemStyle:{areaColor:v('--sand')},label:{show:false}}},series:[{type:'scatter',coordinateSystem:'geo',symbolSize:16,itemStyle:{color:v('--ink'),borderColor:v('--bg'),borderWidth:3},data:P.filter(p=>p.x!=null&&p.y!=null).map(p=>({value:[p.x,p.y],p}))}]});
 chart.on('click',o=>{if(o.data&&o.data.p)location.hash=o.data.p.id})}

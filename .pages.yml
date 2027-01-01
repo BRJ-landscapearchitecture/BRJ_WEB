@@ -9,6 +9,7 @@ content:
     list: true
     fields:
       - { name: id, label: 'Identificador (único, sin espacios)', type: string }
+      - { name: oculto, label: 'Ocultar en la web', type: boolean }
       - { name: titulo, label: 'Título', type: string }
       - { name: titulo_en, label: 'Título en inglés', type: string }
       - name: categoria
@@ -22,6 +23,7 @@ content:
             - { value: '3', label: 'Urbanismo' }
             - { value: '4', label: 'Paisajismo' }
             - { value: '5', label: 'Visualización' }
+            - { value: '6', label: 'Concursos' }
       - { name: lugar, label: 'Lugar', type: string }
       - { name: anio, label: 'Año', type: string }
       - { name: descripcion, label: 'Descripción', type: text }
