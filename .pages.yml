@@ -105,3 +105,13 @@ content:
       - { name: color_fondo, label: 'Color de fondo (ej. #d9d1c3; vacío = original)', type: string }
       - { name: color_texto, label: 'Color del texto (ej. #191612)', type: string }
       - { name: color_mapa, label: 'Color de los países (ej. #b9a88d)', type: string }
+  - name: servicios
+    label: Servicios
+    type: file
+    path: data/servicios.json
+    list: true
+    fields:
+      - { name: titulo, label: 'Título', type: string }
+      - { name: descripcion, label: 'Descripción', type: text }
+      - { name: titulo_en, label: 'Título en inglés', type: string }
+      - { name: descripcion_en, label: 'Descripción en inglés', type: text }
