@@ -197,7 +197,8 @@
   },
   {
     "id": "i",
-    "titulo": "Trópico",
+    "titulo": "Trópico: Matadero Madrid",
+    "titulo_en": "Tropico: Madrid's Slaughterhouse",
     "categoria": [
       "1"
     ],
@@ -216,6 +217,7 @@
   {
     "id": "j",
     "titulo": "Burgas Park Zone 3",
+    "titulo_en": "Burgas Park Zone 3",
     "categoria": [
       "2",
       "3"
@@ -256,36 +258,61 @@
   {
     "id": "l",
     "titulo": "Casa SKP",
+    "titulo_en": "SKP House",
     "categoria": [
       "5"
     ],
     "lugar": "Palm Springs, California",
     "anio": "2023",
     "lat": 33.658158054095836,
-    "lon": -116.23940328329728
+    "lon": -116.23940328329728,
+    "portada": "img/l0.png",
+    "galeria": [
+      "img/l1.png",
+      "img/l2.png",
+      "img/l3.png"
+    ]
   },
   {
     "id": "m",
     "titulo": "Casa Bétera",
+    "titulo_en": "Family home in Bétera",
     "categoria": [
       "5"
     ],
     "lugar": "Bétera",
     "anio": "2024",
+    "equipo": "Borja G. Mulet",
     "lat": 39.57498122846978,
-    "lon": -0.4734931304363893
+    "lon": -0.4734931304363893,
+    "portada": "img/m0.png",
+    "galeria": [
+      "img/m1.png",
+      "img/m2.png",
+      "img/m3.png",
+      "img/m4.png",
+      "img/m5.png"
+    ]
   },
   {
     "id": "n",
     "titulo": "Integración paisajística BIC",
+    "titulo_en": "Landscape integration of 13th century building",
     "categoria": [
       "4",
       "5"
     ],
     "lugar": "Comarca de la Safor, Comunitat Valenciana",
     "anio": "2025-2026",
+    "cliente": "Coworking Sorní 25",
+    "equipo": "Borja G. Mulet",
     "lat": 38.94481308383076,
-    "lon": -0.21088201800044684
+    "lon": -0.21088201800044684,
+    "portada": "img/n0.jpg",
+    "galeria": [
+      "img/n1.jpg",
+      "img/n2.jpg"
+    ]
   },
   {
     "id": "ñ",
