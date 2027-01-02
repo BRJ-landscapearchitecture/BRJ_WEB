@@ -9,8 +9,10 @@
       "3",
       "6"
     ],
-    "lugar": "València",
+    "lugar": "València, España",
     "anio": "2025",
+    "descripcion": "PROYECTO GANADOR\n\nLa propuesta de revitalización de la parte interior de la manzana consiste en transformar la parcela actual en jardines con diversas zonas y ambientes para los usuarios. Una de las principales características del concepto es su carácter sostenible, lo que la convierte en una propuesta que cuenta con un firme respaldo por parte del urbanismo, el paisajismo y la bioarquitectura contemporáneos.\n\nEl reciclaje, la ecología y la sostenibilidad revisten una gran importancia en la propuesta y sirven de base a todas las soluciones constructivas propuestas, garantizando así que el impacto en la economía y el medio ambiente sea mínimo, y garantizando a su vez la recuperación de los procesos ecológicos del suelo. \n\nPara lograrlo, se establecen como pilares fundamentales del proyecto cinco indicadores que explican la contribución de cada solución propuesta, vinculados a su vez a los Objetivos de Desarrollo Sostenible (ODS 8, 11, 12, 13 y 15).\n",
+    "descripcion_en": "WINNING PROJECT\n\nThe revitalization proposal for the interior of the block involves transforming the current lot into gardens with various zones and atmospheres for users. One of the main features of the design is its sustainable nature, making it a proposal strongly supported by current approaches to urban planning, landscaping, and bio-architecture.\n\nRecycling, ecology, and sustainability are of great importance in the proposal, and they articulate all of the construction solutions, thus ensuring that the impact on the economy and the environment is minimal, while restoring the ecologycal traits of the soil.\n\nTo achieve this, 5 indicators that explain what each proposed solution contributes are established as the main foundations of the project, in turn linked to the Sustainable Development Goals (SDGs 8, 11, 12, 13, 15).\n",
     "superficie": "4000 m2/sq m",
     "cliente": "Junta Municipal de Russafa/Ajuntament de València",
     "equipo": "Borja G. Mulet",
@@ -18,6 +20,7 @@
     "lon": -0.36188057312984356,
     "portada": "img/a0.jpg",
     "galeria": [
+      "img/a6.png",
       "img/a1.png",
       "img/a2.png",
       "img/a3.png",
@@ -34,8 +37,11 @@
       "4",
       "6"
     ],
-    "lugar": "Barcelona",
+    "lugar": "Barcelona, España",
     "anio": "2025",
+    "descripcion": "TERCER PREMIO EN CONCURSO INTERNACIONAL DE PAISAJISMO (Piscina Barcelona)\n\nAQUORA, nace como un concepto de balneario o espacio termal público de “wellness” en el Parc Güell de Gaudí, en Barcelona. Se respeta la preexistencia y busca que sea el propio fluir del agua quien configure y determine la geometría del nuevo espacio. Ésta es una alternativa adecuada al proyectar ya que dejamos que sea la propia naturaleza quien decida cómo debe concebirse el espacio.\n\nLa simulación de fluidos permite estudiar y entender la manera en que las aguas discurren hacia los desagües en la Sala Hipóstila y cómo a su vez, ésta es llevada a la cisterna con el objetivo de posteriormente reutilizarse para riego. De ahí el lema: Aquora: el paisatge esculpit per l’aigua. De esta manera, se dota a la propuesta de un carácter eficiente, sostenible y medioambientalmente responsable. \n\nSe pretende recuperar el uso de la cisterna como elemento de almacenamiento y gestión de las aguas de riego y escorrentías.\n\nEsta intervención sobre la Sala Hipóstila se acompaña de otra en el nivel superior, en la Plaça de la Natura, donde con pequeñas modificaciones se busca hacer el espacio más confortable y amable para las personas, con láminas de agua bajas y pequeños rincones ajardinados. Todo ello se plantea desde el sumo respeto al proyecto de Gaudí, entendiendo que ésta es una arquitectura patrimonial de gran riqueza, y que toda ella en su mayoría merece ser conservada. ",
+    "descripcion_en": "THIRD PRIZE IN AN INTERNATIONAL LANDSCAPE ARCHITECTURE COMPETITION (Piscina Barcelona)\n\nAQUORA was conceived as a spa or public “wellness” thermal space within Gaudí’s Parc Güell in Barcelona. The design respects the existing environment and seeks to let the natural flow of water shape and determine the geometry of the new space. This is a suitable approach to design, as it allows nature itself to decide how the space should be conceived.\n\nFluid simulation allows us to study and understand how water flows toward the drains in the Hypostyle Hall and, in turn, how it is channeled to the cistern for subsequent reuse in irrigation. Hence the motto: Aquora: the landscape sculpted by water. In this way, the proposal is imbued with efficiency, sustainability, and environmental responsibility.\n\nThe aim is to restore the cistern’s use as a storage and management system for irrigation water and runoff.\n\nThis intervention in the Hypostyle Hall is accompanied by another on the upper level, in the Plaça de la Natura, where minor modifications are intended to make the space more comfortable and inviting for people, featuring shallow water features and small landscaped areas. All of this is approached with the utmost respect for Gaudí’s design, recognizing that this is a rich architectural heritage and that the vast majority of it deserves to be preserved.\n",
+    "superficie": "6000 m2/sq m ",
     "cliente": "Piscina Barcelona",
     "equipo": "Borja G. Mulet, Laura Irene Hernández Simón",
     "lat": 41.41420777721741,
@@ -49,18 +55,45 @@
     ]
   },
   {
+    "id": "p",
+    "oculto": false,
+    "titulo": "Sendas de Agua",
+    "titulo_en": "Threads of Water",
+    "categoria": [
+      "4",
+      "6"
+    ],
+    "lugar": "València, España",
+    "anio": "2026",
+    "descripcion": "\"Sendas de agua\" es una propuesta paisajística para los antiguos Jardines de Neptuno, en el barrio del Cabanyal-Canyamelar de Valencia, una histórica comunidad pesquera que está experimentando una rápida transformación a pocos pasos de la costa mediterránea. El proyecto parte de una pregunta sencilla pero estimulante: ¿cómo puede un parque público reconectar a un barrio obrero con su propia identidad y, al mismo tiempo, abrirlo hacia el mar?\n\nLa respuesta se inspira en la inteligencia espacial del jardín valenciano tradicional —su planitud, sus canales de agua, sus huertos de cítricos, sus recintos en capas— y reinterpreta estos principios desde una perspectiva contemporánea. Aquí, el agua no es un elemento decorativo, sino infraestructura, narrativa y umbral. Un estanque lineal recorre el borde del parque a modo de acequia, estructurando toda la composición y definiendo un doble anillo de vegetación y agua que protege un núcleo contemplativo del ruido urbano que lo rodea.\n\nLa propuesta es un cuidadoso acto de traducción: tomar el vocabulario hortícola y formal de una tradición jardinera centenaria y pedirle que funcione como un parque de barrio del siglo XXI: poroso, estacional, resiliente y profundamente arraigado en el lugar.",
+    "descripcion_en": "\"Threads of Water\" is a landscape proposal for the former Neptune Gardens in the Cabanyal-Canyamelar neighbourhood of Valencia — a historic fishing community undergoing rapid transformation just steps from the Mediterranean shore. The project begins with a simple but generative question: how can a public park reconnect a working-class neighbourhood with its own identity while simultaneously opening it toward the sea?\n\nThe answer draws on the spatial intelligence of the traditional Valencian garden — its flatness, its water channels, its citrus groves, its layered enclosures — and reinterprets these principles through a contemporary lens. Water is not decoration here; it is infrastructure, narrative, and threshold. A linear pond runs along the park's edge like an \"acequia\", structuring the whole composition and defining a green-and-water double ring that protects a contemplative core from the urban noise surrounding it.\n\nThe proposal is a careful act of translation: taking the horticultural and formal vocabulary of a centuries-old garden tradition and asking it to perform as a twenty-first-century neighbourhood park — porous, seasonal, resilient, and deeply rooted in place.",
+    "superficie": "24000 m2/sq m",
+    "cliente": "Inspireli Awards",
+    "equipo": "Borja G. Mulet, Ainara Quiles",
+    "lat": 39.46458444964098,
+    "lon": -0.3249319932897668,
+    "portada": "img/p0.jpg",
+    "galeria": [
+      "img/p1.png",
+      "img/p2.jpg",
+      "img/p3.jpg",
+      "img/p4.jpg",
+      "img/p5.jpg"
+    ]
+  },
+  {
     "id": "h",
     "oculto": false,
     "titulo": "Renaturalizar para reconectar: Plaza de Castilla",
-    "titulo_en": "Rewilding for reconnecting: Plaza de Castilla",
+    "titulo_en": "Rewilding to reconnect: Plaza de Castilla",
     "categoria": [
       "3",
       "6"
     ],
-    "lugar": "Madrid",
+    "lugar": "Madrid, España",
     "anio": "2025",
-    "descripcion": "PROYECTO FINALISTA",
-    "descripcion_en": "FINALIST PROJECT\n\n",
+    "descripcion": "PROYECTO FINALISTA\n\nLa propuesta “Renaturalizar para reconectar: la plaza como pulmón urbano” parte de una lectura detallada del lugar que ayuda a evidenciar sus principales problemáticas, e identificar aquel\nlos elementos relevantes a mantener como la Columna de Calatrava o el Monumento a Calvo \nSotelo. Concretamente el entorno de Plaza de Castilla carece de una infraestructura verde de calidad que contribuya a mitigar los efectos tan acusados de las islas de calor (Madrid fue nombrada la mayor isla de calor del mundo en 2023 según estudios). \n\nSe plantea una solución de diseño que conlleva una modificación del trazado de la rotonda como elemento central de la plaza, así como de las incorporaciones y salidas de la misma de calles adyacentes. De esta manera el espacio se reconfigura para crear un ámbito central con extensas superficies de zonas verdes que favorezcan la sensación térmica, el bienestar general de los usuarios y la propia estética del lugar. \n\nEl área central queda complementada por otras zonas con abundante uso del verde, tanto en las manzanas próximas como en las nuevas islas creadas entre las bifurcaciones. Esta reordenación del entorno permitiría, además, la reducción del tráfico en la propia glorieta gracias a los nuevos recorridos planteados. \n\nLa nueva plaza se concibe, pues, como un gran pulmón verde que responde y aborda la crisis climática actual, fomenta la accesibilidad, revaloriza y humaniza un espacio que actualmente tiene a los vehículos como principales protagonistas.",
+    "descripcion_en": "FINALIST PROJECT\n\nThe proposal “Rewilding to Reconnect: The Plaza as an Urban Lung” is based on a detailed analysis of the site that helps highlight its main challenges and identify those relevant elements worth preserving, such as the Calatrava Column or the Monument to Calvo Sotelo. Specifically, the area surrounding Plaza de Castilla lacks high-quality green infrastructure that would help mitigate the severe effects of heat islands (Madrid was named the world’s largest heat island in 2023, according to studies).\n\nA design solution is proposed that involves modifying the layout of the roundabout as the central element of the plaza, as well as the entry and exit points from adjacent streets. In this way, the space is reconfigured to create a central area with extensive green spaces that improve the thermal comfort, the general well-being of users, and the aesthetics of the site itself.\n\nThe central area is complemented by other zones with abundant greenery, both in the nearby city blocks and in the new islands created between the road junctions. This reorganization of the surroundings would also reduce traffic within the roundabout itself thanks to the proposed new routes.\n\nThe new plaza is thus conceived as a large green lung that responds to and addresses the current climate crisis, promotes accessibility, and revitalizes and humanizes a space where vehicles currently take center stage.",
     "superficie": "40000 m2/sq m",
     "cliente": "Ayuntamiento de Madrid",
     "equipo": "Borja G. Mulet",
@@ -88,7 +121,9 @@
     ],
     "lugar": "Sofia, Bulgaria",
     "anio": "2026",
-    "superficie": "6000 m2/sq m",
+    "descripcion": "La idea central del proyecto es una escuela integrada en el paisaje urbano. En lugar de aislarse de su entorno, la escuela se concibe como una extensión de la ciudad: un lugar donde el aprendizaje, el movimiento y la vida al aire libre se conectan con el tejido urbano en su conjunto. Este concepto toma forma a través de una cadena de decisiones interdependientes, cada una de las cuales responde a las condiciones creadas por el paso anterior.\n\nDado que la ampliación debe preservar la estructura existente, su crecimiento se limita al límite norte. Ocupar este límite establece un perímetro claro y permite que el nuevo volumen se integre con el edificio existente en lugar de sustituirlo. A su vez, cerrar el límite norte crea un interior protegido que se abre como un espacio exterior continuo. Este paisaje protegido se convierte en el corazón de la escuela, uniendo sus diferentes zonas y ofreciendo a la comunidad un entorno compartido para el aprendizaje, el encuentro y el juego.\n\nEl nuevo edificio se concibe como un volumen de geometría variable que enriquece visualmente el entorno y a su vez genera múltiples visuales del paisaje desde las aulas. ",
+    "descripcion_en": "A school woven into the urban landscape is the project’s central idea. Rather than standing apart from its surroundings, the school is conceived as an extension of the city: a place where learning, movement and outdoor life are connected to the wider urban fabric. This concept takes shape through a chain of interdependent decisions, each one responding to the conditions created by the previous step.\n\nBecause the extension must preserve the existing structure, its growth is limited to the northern boundary. Occupying this edge establishes a clear perimeter and allows the new volume to work with the existing building rather than replace it. In turn, enclosing the northern boundary creates a sheltered interior that opens out as a continuous outdoor space. This protected landscape becomes the heart of the school, linking its different areas and giving the community a shared setting for \nlearning, gathering and play.\n\nThe new building is designed as a volume with variable geometry that visually enriches the surroundings while also providing multiple views of the landscape from the classrooms. ",
+    "superficie": "> 7000 m2/sq m",
     "cliente": "William Gladstone School",
     "equipo": "Borja G. Mulet",
     "lat": 42.70211176056129,
@@ -113,8 +148,10 @@
       "4",
       "6"
     ],
-    "lugar": "Deià, Mallorca",
+    "lugar": "Deià, España",
     "anio": "2026",
+    "descripcion": "Bajo el lema de Sota ses oliveres, se propone habitar el paisaje desde la sombra y una relación directa con el lugar. Son los olivares el elemento que da nombre al proyecto, un árbol especialmente arraigado en la cultura mediterránea que genera espacios de estancia y protege del calor. Bajo sus copas, el jardín se entiende como una concatenación de espacios para reunirse, descansar, jugar y contemplar el paisaje de la Tramuntana. Es en este sentido que se rinde homenaje a la expresión a l’hora de sa fresca, momento en el que el frescor dado por el atardecer propicia momentos de encuentro y relación. Ese momento sería permanente en este jardín.\n\nLa propuesta, además, responde al escenario de crisis climática en que nos encontramos, donde el confort térmico y un uso responsable de los recursos son premisas fundamentales. El objetivo no es imponer un jardín ajeno al lugar ni que éste consuma agua constantemente. Es, por el contrario, la creación de un espacio habitable a partir de las condiciones que ofrece el territorio: topografía, vegetación, suelo y especialmente su paisaje.",
+    "descripcion_en": "Under the motto “Sota ses oliveres,” the project aims to experience the landscape through shade and a direct connection to the place. Olive groves are the element that gives the project its name—a tree deeply rooted in Mediterranean culture that creates spaces for lingering and provides protection from the heat. Beneath their canopies, the garden is conceived as a series of interconnected spaces for gathering, resting, playing, and contemplating the Tramuntana landscape. It is in this sense that the project pays homage to the expression “a l’hora de sa fresca”—the moment when the coolness of dusk fosters opportunities for connection and interaction. That moment would be a constant feature of this garden.\n\nThe proposal also addresses the climate crisis we are currently facing, where thermal comfort and the responsible use of resources are fundamental principles. The goal is not to impose a garden that is out of place or one that constantly consumes water. Rather, it is to create a livable space based on the conditions offered by the land: topography, vegetation, soil, and especially its landscape.",
     "superficie": "14000 m2/sq m",
     "cliente": "Mallorca Design Day",
     "equipo": "Borja G. Mulet",
@@ -139,8 +176,10 @@
       "1",
       "4"
     ],
-    "lugar": "Madrid",
+    "lugar": "Madrid, España",
     "anio": "2025",
+    "descripcion": "PROYECTO NOMINADO A PREMIOS MINI DISEÑO 2026, CDICV2025 y Matrícula de Honor.\n\nEl Hospital de Maudes es una obra de 1916 de Antonio Palacios ubicada en el distrito de Chamberí en Madrid. Se trata de un edificio con la máxima protección patrimonial, y a la vez muy desconocido. Cuenta con un elevado valor arquitectónico y paisajístico. Durante el siglo XX pasó de hospital de obreros a hospital para militares, y en la actualidad es la sede de una Consejería de Madrid. \n\nEl concepto del proyecto es revalorizar este edificio emblemático cambiando su uso a Hotel. Con ello se reactivaría la zona, y pondría en el mapa esta construcción de Palacios. Para ello todo el diseño busca evocar los grandes hoteles del siglo XX respetando la arquitectura y diseño preservado, e incorporando nuevas soluciones sostenibles y actuales, que permitan conseguir una imagen de palacio, pero sin sacrificar la conciencia actual. \n\nEl proyecto aborda el diseño de todos los niveles y espacios, desde su definición en planta hasta el detalle constructivo: distribución, mobiliario, iluminación, drenajes sostenibles, pavimentos y materialidad.. También se diseñan con gran detalle los jardines, que son otro elemento catalogado y que contribuyen a la estética, calidad ambiental y confort del complejo de Maudes.",
+    "descripcion_en": "PROJECT NOMINATED FOR THE 2026 MINI DESIGN AWARDS, CDICV2025, AND HONORS RANK.\n\nThe Maudes Hospital is a 1916 building designed by Antonio Palacios, located in the Chamberí district of Madrid. It is a building with the highest level of heritage protection, yet it remains largely unknown. It possesses significant architectural and landscape value. During the 20th century, it evolved from a workers’ hospital to a military hospital, and today it serves as the headquarters of a Madrid regional government department.\n\nThe project’s concept is to revitalize this iconic building by converting it into a hotel. This would revitalize the area and put Palacios’s building on the map. To achieve this, the entire design seeks to evoke the grand hotels of the 20th century while respecting the preserved architecture and design, and incorporating new, sustainable, and contemporary solutions that create a palatial image without sacrificing modern sensibilities.\n\nThe project addresses the design of all levels and spaces, from the floor plan layout to construction details: layout, furnishings, lighting, sustainable drainage systems, flooring, and materials. The gardens—another listed feature that contributes to the aesthetics, environmental quality, and comfort of the Maudes complex—are also designed with great attention to detail.",
     "superficie": "13000 m2/sq m",
     "cliente": "Universitat Politècnica de València",
     "equipo": "Borja G. Mulet",
@@ -169,6 +208,8 @@
     ],
     "lugar": "San Miguel de Tucumán, Argentina",
     "anio": "2026",
+    "descripcion": "PROYECTO FINALISTA\n\n\"Sendas del recuerdo\" es una propuesta urbana y paisajística situada cerca de Tucumán, en Argentina. La primera fase consiste en un proyecto de planificación general que redefine todo el sector, de 350 ha, permitiendo un uso híbrido del suelo, amplios servicios públicos y la prolongación de la trama urbana. La segunda fase consiste en el diseño de un parque vinculado al antiguo Arsenal, que sirvió como centro de detención y tortura clandestino durante la represión en el país.\n\nEl parque es la pieza central del plan director y tiene un profundo significado. La estrategia conmemorativa tiene como objetivo convertir el parque en un memorial para las víctimas de la represión. Con este fin, se propone, en un radio de 200 metros centrado en la fosa común, una intervención paisajística sensible y reflexiva, centrada en la plantación de árboles. Se crea una gran pradera silvestre que invita a la contemplación, fragmentada por los trazos de senderos históricos y en la que destacan 14 bosquecillos o masas de lapachos (Handroanthus impetiginosus) de diversa densidad, cada uno de los cuales conmemora a una de las 14 víctimas ejecutadas en el Arsenal. Estos árboles florecerán entre agosto y octubre, creando un paisaje bello y evocador que redefine el emplazamiento.\n\nEl parque funciona también como una infraestructura hidráulica, con importantes modificaciones topográficas que crean numerosas terrazas o cuencas para que el agua pueda almacenarse, filtrarse y mantener intacto el tejido urbano circundante.",
+    "descripcion_en": "FINALIST PROJECT\n\n\"Flows of Memory\" is an urban, and landscape proposal near Tucumán, in Argentina. The first phase consists of a masterplanning project that redefines the whole 350 ha sector allowing for hybrid land use, extensive public services and a continuation of the city grid. The second phase is the design of a park linked to the old Arsenal, which served as a detention and clandestine torture center during the repression in the country. \n\nThe park is the center piece of the masterplan and carries a profound meaning. The commemorative strategy aims to establish the park as a memorial to the victims of repression. To this end, within a 200-meter radius centered on the mass grave, a sensitive and thoughtful landscaping intervention is proposed, centered on tree plantings. A large, contemplative wild meadow is created, fragmented by the traces of historic paths, and featuring 14 clusters—or groves—of lapacho trees (Handroanthus impetiginosus) of varying densities, each commemorating one of \nthe 14 victims executed at the Arsenal. These trees will bloom between August and October, creating a beautiful and evocative landscape that redefines the site.\n\nThe park operates as a hydraulic infrastructure as well, with important topographic alterations that create many terraces or bassins so that water can be stored, filtered and keep the surrounding urban fabric intact. ",
     "superficie": "350 ha",
     "cliente": "Inspireli & Tucumán municipalty",
     "equipo": "Borja G. Mulet",
@@ -192,8 +233,10 @@
     "categoria": [
       "1"
     ],
-    "lugar": "València",
+    "lugar": "València, España",
     "anio": "2024",
+    "descripcion": "\"Sinsentido\" es un concepto de restaurante situado en el Museo de Bellas Artes de Valencia, España, que rinde homenaje al pintor surrealista Salvador Dalí. \n\nEl diseño emula la obra pictórica, es caprichoso y surrealista, con formas orgánicas, casi derretidas y amorfas que recuerdan al cliente algunas de sus obras más famosas. El ambiente general es cálido y acogedor; se trata de un espacio atractivo que cuenta con un patio o terraza exterior para los comensales del restaurante. La paleta de colores de este espacio se inspira, por supuesto, en las obras de Dalí, utilizando colores generalmente neutros, con algunos toques de tonos hipersaturados como el azul cielo o un amarillo intenso. \n\nEste espacio exterior sigue la misma lógica de diseño, utilizando las curvas como elemento geométrico principal e incorporando especies que también parecen derretirse, como la glicinia, las enredaderas u otras que aportan movimiento al espacio, como la hierba con aspecto de pluma. El patio exterior incluye una fuente inspirada en su cuadro \"La fuente\", cuidadosamente diseñada para parecer un elemento que emerge del pavimento, con una transición suave entre los planos vertical y horizontal. Este es un rasgo común entre los espacios interiores y exteriores del proyecto.",
+    "descripcion_en": "“Nonsense” is a restaurant concept located in the Museum of Fine Arts in Valencia, Spain, that pays homage to the surrealist painter Salvador Dalí.\n\nThe design emulates his paintings; it is whimsical and surreal, featuring organic, almost melted, and amorphous shapes that remind diners of some of his most famous works. The overall atmosphere is warm and inviting; it is an attractive space that features an outdoor patio or terrace for restaurant guests. The color palette of this space is, of course, inspired by Dalí’s works, using generally neutral colors with a few touches of hypersaturated tones such as sky blue or intense yellow.\n\nThis outdoor space follows the same design logic, using curves as the primary geometric element and incorporating plant species that also appear to be melting—such as wisteria and vines—as well as others that add movement to the space, like feather-like grass. The outdoor courtyard features a fountain inspired by his painting “The Fountain,” carefully designed to appear as if it’s emerging from the pavement, with a smooth transition between the vertical and horizontal planes. This is a common feature shared by both the interior and exterior spaces of the project.",
     "superficie": "600",
     "cliente": "Universitat Politècnica de València",
     "equipo": "Borja G. Mulet",
@@ -217,7 +260,7 @@
     "categoria": [
       "1"
     ],
-    "lugar": "Madrid",
+    "lugar": "Madrid, España",
     "anio": "2023",
     "lat": 40.39166155828875,
     "lon": -3.697740298961036,
@@ -239,8 +282,10 @@
       "3",
       "6"
     ],
-    "lugar": "Burgas",
+    "lugar": "Burgas, Bulgaria",
     "anio": "2025",
+    "descripcion": "El diseño de la propuesta, y por extensión su concepto, se basa en una idea sólida: integrar la naturaleza en la infraestructura verde existente de la ciudad, pero también en el propio edificio, de modo que todo el espacio funcione como una unidad única. Esto implica un uso abundante de vegetación, un aspecto fundamental de la propuesta que se aborda con gran detalle y meticuloso cuidado.\n\nEsta vegetación coloniza las fachadas y los tejados, potenciando la sensibilidad hacia la naturaleza. Complementa los grandes paneles acristalados, que crean una sensación casi imperceptible de interior y exterior. El proyecto también se concibe como una experiencia sensorial en la que la naturaleza, tanto la vegetación como el agua, estimula al usuario y enriquece su experiencia. Esto se consigue a través de los intensos colores de la vegetación, con interesantes variaciones estacionales, así como de sistemas acuáticos interactivos que dinamizan el entorno y lo refrescan en los meses de verano.\n\nEste nuevo desarrollo se convierte en un bosque urbano que conecta, integra y estimula a nivel cívico, urbano, medioambiental y perceptivo. Otros aspectos fundamentales del proyecto son la sostenibilidad, la eficiencia y la biodiversidad. El objetivo general es fomentar una relación armoniosa entre los ciudadanos, la naturaleza y la ciudad.\n\nEsta sería una forma sencilla de articular los fundamentos del proyecto. Al fin y al cabo, todos formamos parte de una misma unidad; todos somos y procedemos de la naturaleza.",
+    "descripcion_en": "The design of the proposal, and by extension its concept, is based on a solid idea: integrating nature into the city’s existing green infrastructure, but also into the building itself, so that the entire space functions as a single unit. This involves the abundant use of greenery, a fundamental aspect of the proposal that is addressed in great detail and with meticulous care.\n\nThis vegetation colonizes the facades and roofs, enhancing sensitivity to nature. It complements the large glass panels, which create an almost imperceptible sense of interior and exterior. The project is also conceived as a sensory experience in which nature, both vegetation and water, stimulates the user and enriches their experience. This is achieved through the rich colors of the vegetation, with interesting seasonal varieties, as well as interactive water systems that energize the environment and cool it down in the summer months.\n\nThis new development becomes an urban forest that connects, integrates, and stimulates on a civic, urban, environmental, and perceptual level. Other fundamental aspects of the project include sustainability, efficiency, and biodiversity. The overarching objective is to foster a harmonious relationship between citizens, nature, and the city.\n\nThis would be a straightforward way to articulate the foundation of the project. After all, we are all part of a single unit; we all are and come from nature",
     "superficie": "9000 m2/sq m",
     "cliente": "Ayuntamiento de Burgas/Burgas Municipalty",
     "equipo": "Borja G. Mulet",
@@ -264,8 +309,13 @@
       "4",
       "6"
     ],
-    "lugar": "Collegno",
+    "lugar": "Collegno, Italia",
     "anio": "2026",
+    "descripcion": "\"Un jardín para sanar\" concibe el parque de Certosa como una infraestructura ecológica y social capaz de transformar el paisaje existente mediante intervenciones de bajo impacto y alto valor ambiental. El proyecto se articula en torno al concepto de \"parque esponja, integrando la gestión natural del agua, la biodiversidad y el bienestar colectivo.\n\nLa idea rectora parte de la creación de dos ejes complementarios, uno contemplativo y otro activo, conectados por un bosque urbano que actúa como núcleo del parque. Este sistema se desarrolla mediante una composición de tres anillos que organizan los recorridos y generan una transición gradual entre espacios abiertos, áreas de actividad y ambientes más íntimos y vegetados.\n\nLa estructura paisajística se configura a partir de cinco capas interrelacionadas: el terreno existente, los recorridos, los jardines de lluvia y la vegetación arbustiva, el arbolado y los elementos arquitectónicos. Su superposición permite construir un paisaje continuo, respetando los árboles existentes y minimizando las modificaciones topográficas.\n\nEl agua constituye uno de los principales motores del diseño. Los jardines de lluvia y las superficies permeables favorecen la retención, infiltración y depuración natural del agua, creando hábitats que enriquecen la biodiversidad.",
+    "descripcion_en": "“Healing Garden: the green catalyst” envisions Certosa Park as an ecological and social infrastructure capable of transforming the existing landscape through low-impact interventions with high environmental value. The project is structured around the concept of a “sponge park,” integrating natural water management, biodiversity, and collective well-being.\n\nThe guiding idea is based on the creation of two complementary axes—one contemplative and the other active—connected by an urban forest that serves as the park’s core. This system is developed through a composition of three rings that organize the pathways and create a gradual transition between open spaces, activity areas, and more intimate, vegetated environments.\n\nThe landscape structure is configured through five interrelated layers: the existing terrain, the pathways, the rain gardens and shrubbery, the trees, and the architectural elements. Their overlapping creates a continuous landscape, respecting the existing trees and minimizing topographic alterations.\n\nWater is one of the main driving forces behind the design. The rain gardens and permeable surfaces promote water retention, infiltration, and natural purification, creating habitats that enrich biodiversity.",
+    "superficie": "25000 m2/sq m",
+    "cliente": "Non-Architecture Competitions, Municipalty of Collegno",
+    "equipo": "Borja G. Mulet",
     "lat": 45.0822482766518,
     "lon": 7.5804665853861035,
     "portada": "img/k0.jpg",
@@ -285,8 +335,13 @@
     "categoria": [
       "5"
     ],
-    "lugar": "Palm Springs, California",
+    "lugar": "Palm Springs, California, Estados Unidos",
     "anio": "2023",
+    "descripcion": "Proyecto de renderizado y desarrollo de vistas 3d para una posible vivienda unifamiliar en California. ",
+    "descripcion_en": "Project involving 3D rendering and visualization for a potential single-family home in California.",
+    "superficie": "1200 m2/sq m",
+    "cliente": "Privado",
+    "equipo": "Borja G. Mulet",
     "lat": 33.658158054095836,
     "lon": -116.23940328329728,
     "portada": "img/l0.png",
@@ -304,8 +359,12 @@
     "categoria": [
       "5"
     ],
-    "lugar": "Bétera",
+    "lugar": "Bétera, España",
     "anio": "2024",
+    "descripcion": "Proyecto de renderizado y desarrollo de vistas 3d para una posible vivienda unifamiliar a las afueras de Valencia.",
+    "descripcion_en": "Project involving 3D rendering and the creation of 3D views for a potential single-family home on the outskirts of Valencia.",
+    "superficie": "700 m2/sq m",
+    "cliente": "Privado",
     "equipo": "Borja G. Mulet",
     "lat": 39.57498122846978,
     "lon": -0.4734931304363893,
@@ -327,8 +386,11 @@
       "4",
       "5"
     ],
-    "lugar": "Comarca de la Safor, Comunitat Valenciana",
+    "lugar": "Comunitat Valenciana, España",
     "anio": "2025-2026",
+    "descripcion": "Proyecto de renderizado y desarrollo de vistas 3d para la integración paisajística de un desarrollo hotelero en la comarca de la Safor. Desarrollo del proyecto paisajístico del hotel en 2026, incluyendo jardines, aparcamientos, espacios forestales y caminos (no publicado).",
+    "descripcion_en": "Project involving 3D rendering and visualization for the landscape integration of a hotel development in the Safor region. Development of the hotel’s landscape design for 2026, including gardens, parking lots, wooded areas, and paths (unpublished).",
+    "superficie": "126000 m2/sq m",
     "cliente": "Coworking Sorní 25",
     "equipo": "Borja G. Mulet",
     "lat": 38.94481308383076,
@@ -348,19 +410,23 @@
       "3",
       "6"
     ],
-    "lugar": "València",
+    "lugar": "València, España",
     "anio": "2026",
-    "cliente": "Infravision",
+    "descripcion": "El proyecto se ubica en el área meridional de Valencia, entre la ciudad consolidada, el barrio de Turianova y los barrios de Fuente de San Luis y Castellar-Oliveral. Esta zona se distingue por la presencia de la huerta protegida y se encuentra significativamente fragmentada por importantes infraestructuras, tales como la playa de vías y el taller ferroviario de Fuente de San Luis.\n\nEn la actualidad, este ámbito opera como un espacio intersticial donde convergen sistemas inconexos, tales como el tejido urbano, las infraestructuras grises y el paisaje agrícola. La ausencia de continuidad peatonal y ciclista, en conjunción con la presencia de barreras físicas y ecológicas, obstaculiza la relación fluida entre el núcleo urbano y su área productiva, así como la conexión con el litoral.\n\nEl elemento estructurador del proyecto es un eje principal de orientación norte-sur, fundamentado en el PGOU, que atraviesa la huerta y las infraestructuras y confiere continuidad al territorio hasta los Poblados del Sur. Este eje se ve complementado por conexiones transversales de dirección este-oeste, las cuales intersecan los distintos fragmentos urbanos y garantizan la accesibilidad desde los barrios colindantes.\n\nLos puntos de intersección sobre la infraestructura ferroviaria se conceptualizan como episodios paisajísticos únicos, mediante la implementación de una pasarela y recorridos que no solo resuelven la conexión, sino que también generan nuevas experiencias espaciales y visuales sobre el territorio.\nLa huerta protegida deja de entenderse como un vacío pasivo para convertirse en una infraestructura productiva, ecológica y social.\n\nEl taller ferroviario de Fuente de San Luis, actualmente una barrera urbana significativa, se reinterpreta como un borde activo mediante la incorporación de elementos vegetales, recorridos perimetrales y elementos de transición que reducen su impacto y lo integran paisajísticamente en el conjunto.\n\nDe esta manera, se entiende el proyecto como un itinerario paisajístico metropolitano que une los flancos este de Fuente de San Luis y oeste de Castellar, terminando de consolidar ambos bordes. ",
+    "descripcion_en": "The project is located in the southern part of Valencia, between the established city center, the Turianova neighborhood, and the Fuente de San Luis and Castellar-Oliveral neighborhoods. This area is characterized by the presence of protected agricultural land and is significantly fragmented by major infrastructure, such as the rail yard and the Fuente de San Luis railway workshop.\n\nCurrently, this area functions as an interstitial space where disconnected systems—such as the urban fabric, gray infrastructure, and the agricultural landscape—converge. The lack of pedestrian and bicycle continuity, combined with the presence of physical and ecological barriers, hinders a fluid relationship between the urban core and its productive area, as well as the connection to the coastline.\n\nThe project’s structuring element is a main north-south axis, based on the General Urban Development Plan (PGOU), which crosses the agricultural land and infrastructure and provides continuity to the territory all the way to the Poblados del Sur. This axis is complemented by east-west cross-connections, which intersect the various urban fragments and ensure accessibility from the adjacent neighborhoods.\n\nThe points where the railway infrastructure intersects with the landscape are conceptualized as unique landscape features through the implementation of a footbridge and pathways that not only provide a connection but also create new spatial and visual experiences within the area.\nThe protected garden is no longer viewed as a passive void but rather as a productive, ecological, and social infrastructure.\n\nThe Fuente de San Luis railway yard, currently a significant urban barrier, is reinterpreted as an active boundary through the incorporation of vegetation, perimeter paths, and transitional elements that reduce its impact and integrate it into the landscape as a whole.\n\nIn this way, the project is conceived as a metropolitan landscape route that connects the eastern flank of Fuente de San Luis with the western flank of Castellar, thereby fully consolidating both edges.",
+    "superficie": "86 ha",
+    "cliente": "Infravision Competition",
     "equipo": "Borja G. Mulet",
     "lat": 39.439322137981456,
     "lon": -0.3678774595738891,
-    "portada": "img/ñ0.jpg",
+    "portada": "img/o0.jpg",
     "galeria": [
-      "img/ñ1.jpg",
-      "img/ñ2.jpg",
-      "img/ñ3.jpg",
-      "img/ñ6.jpg",
-      "img/ñ5.jpg"
+      "img/o1.jpg",
+      "img/o2.jpg",
+      "img/o3.jpg",
+      "img/o4.jpg",
+      "img/o5.jpg",
+      "img/o6.jpg"
     ]
   }
 ]
