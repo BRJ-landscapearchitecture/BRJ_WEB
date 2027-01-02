@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "titulo": "¡Comenzamos una nueva etapa!",
+    "fecha": "2027-01-02",
+    "texto": "Con el comienzo del nuevo año abrimos nuestra web, donde además de mostrar nuestro trabajo y ofertar nuestros servicios, estamos abiertos a cualquier consulta, colaboración y encargo!",
+    "titulo_en": "New beginnings!",
+    "texto_en": "With the start of the new year, we’re launching our website, where—in addition to showcasing our work and offering our services—we’re open to any questions, collaborations, and commissions!",
+    "oculto": false
+  }
+]
