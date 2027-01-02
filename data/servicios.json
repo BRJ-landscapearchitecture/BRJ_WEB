@@ -1,9 +1,9 @@
 [
   {
     "titulo": "Diseño de interiores",
-    "descripcion": "Espacio, materia, luz y mobiliario.",
+    "descripcion": "Diseño de espacios residenciales, restauración u hotelero. Mobiliario e iluminación. Rehabilitaciones, reformas y obra nueva. ",
     "titulo_en": "Interior design",
-    "descripcion_en": "Space, material, light and furniture."
+    "descripcion_en": "Residential, restaurant, and hotel interior design. Furniture and lighting. Renovations, remodeling, and new construction."
   },
   {
     "titulo": "Paisajismo y espacio público",
@@ -13,26 +13,20 @@
   },
   {
     "titulo": "Urbanismo y masterplanes",
-    "descripcion": "Diseño y colaboración en proyectos a escala de barrio, ciudad y territorial.",
+    "descripcion": "Diseño y colaboración en proyectos a escala de barrio, ciudad (desarrollos y regeneraciones) y territorial.",
     "titulo_en": "Urban design and masterplanning",
-    "descripcion_en": "Design and collaboration at neighbourhood, city and regional scale."
+    "descripcion_en": "Design and collaboration on projects at the neighborhood, city (new developments and urban regeneration), and regional levels."
   },
   {
-    "titulo": "Infraestructura verde",
-    "descripcion": "Soluciones basadas en la naturaleza para agua, suelo y clima.",
-    "titulo_en": "Green infrastructure",
-    "descripcion_en": "Nature-based solutions for water, soil and climate."
-  },
-  {
-    "titulo": "Visualización",
-    "descripcion": "Renders e imagen de proyecto.",
-    "titulo_en": "Visualization",
-    "descripcion_en": "Renders, infographics and project imagery."
+    "titulo": "Visualización arquitectónica",
+    "descripcion": "Renders, infografías e imágenes de proyecto. ",
+    "titulo_en": "Architectural visualization",
+    "descripcion_en": "Renders, infographics and project imagery. "
   },
   {
     "titulo": "Modelado y representación",
     "descripcion": "Modelos 3D, planos y diagramas.",
-    "titulo_en": "3D modelling and drawing",
+    "titulo_en": "3D modelling and drafting",
     "descripcion_en": "3D models, plans and diagrams."
   }
 ]
