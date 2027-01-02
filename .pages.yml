@@ -47,9 +47,6 @@ content:
           - { name: presentacion, type: text }
           - { name: estudio, type: text }
           - { name: filosofia, type: text }
-          - { name: nombre, type: string }
-          - { name: cargo, type: string }
-          - { name: bio, type: text }
       - name: en
         label: 'Inglés'
         type: object
@@ -57,9 +54,6 @@ content:
           - { name: presentacion, type: text }
           - { name: estudio, type: text }
           - { name: filosofia, type: text }
-          - { name: nombre, type: string }
-          - { name: cargo, type: string }
-          - { name: bio, type: text }
       - name: contacto
         label: 'Contacto'
         type: object
@@ -117,3 +111,31 @@ content:
       - { name: descripcion, label: 'Descripción', type: text }
       - { name: titulo_en, label: 'Título en inglés', type: string }
       - { name: descripcion_en, label: 'Descripción en inglés', type: text }
+  - name: equipo
+    label: Equipo
+    type: file
+    path: data/equipo.json
+    list: true
+    fields:
+      - { name: nombre, label: 'Nombre', type: string }
+      - { name: foto, label: 'Foto', type: image }
+      - { name: cargo, label: 'Cargo', type: string }
+      - { name: cargo_en, label: 'Cargo en inglés', type: string }
+      - { name: biografia, label: 'Biografía', type: text }
+      - { name: biografia_en, label: 'Biografía en inglés', type: text }
+      - { name: cv, label: 'Currículum vitae (PDF)', type: file }
+      - { name: oculto, label: 'Ocultar en la web', type: boolean }
+  - name: noticias
+    label: Noticias
+    type: file
+    path: data/noticias.json
+    list: true
+    fields:
+      - { name: titulo, label: 'Título', type: string }
+      - { name: fecha, label: 'Fecha', type: date }
+      - { name: texto, label: 'Texto', type: text }
+      - { name: titulo_en, label: 'Título en inglés', type: string }
+      - { name: texto_en, label: 'Texto en inglés', type: text }
+      - { name: imagenes, label: 'Imágenes', type: image, list: true }
+      - { name: enlace, label: 'Enlace (https://…)', type: string }
+      - { name: oculto, label: 'Ocultar en la web', type: boolean }

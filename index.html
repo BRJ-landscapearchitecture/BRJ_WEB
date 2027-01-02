@@ -23,8 +23,10 @@ li{list-style:none;border-top:1px solid;padding:1rem 0;font:300 clamp(1.3rem,3vw
 input,textarea{display:block;width:100%;background:none;color:inherit;border:0;border-bottom:1px solid;padding:.8rem 0;font:inherit;margin-bottom:1rem}
 @media(max-width:700px){.grid>a{grid-column:1/-1!important;margin-top:0!important}.grid .pl{min-height:34vh}.two{grid-template-columns:1fr}#map{height:60vh}.hero{height:60vh}nav a:first-child{width:100%}}
 .two img{width:100%;align-self:start}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:3rem}.team img,.news img{width:100%;margin-bottom:1rem}.cv{text-decoration:underline}
+.news{max-width:760px}.news article{border-top:1px solid;padding:2rem 0}.ok{display:flex;gap:.6rem;margin-bottom:1rem}.ok input{width:auto;margin:0}
 </style></head><body>
-<nav><a href="#inicio">BRJ Arquitectura del Paisaje</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a href="#contacto">Contacto</a><button id="lg">English</button></nav>
+<nav><a href="#inicio">BRJ Arquitectura del Paisaje</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a href="#noticias">Noticias</a><a href="#contacto">Contacto</a><button id="lg">English</button></nav>
 <main id="app"></main>
 <script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/dist/echarts.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
@@ -59,6 +61,9 @@ bio: `Graduate in Interior Architecture (GDAI). Completed the coursework of the 
 (async()=>{const J=f=>fetch(f,{cache:'no-store'}).then(r=>r.json());const [pr,tx]=await Promise.all([J('data/proyectos.json'),J('data/textos.json')]);pr.splice(0,pr.length,...pr.filter(q=>!q.oculto));
 const TEXTOS=tx,CONTACTO=tx.contacto;
 const SERV=await J('data/servicios.json').catch(()=>[]);
+const [EQ,NEWS]=await Promise.all(['equipo','noticias'].map(n=>J(`data/${n}.json`).catch(()=>[])));
+const esc=t=>String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+const L=(x,k)=>esc((lang==='en'&&x[k+'_en'])||x[k]),par=t=>t.split('\n').filter(Boolean).map(q=>`<p>${q}</p><br>`).join(''),img=f=>`<img src="${encodeURI(f)}" alt="" onerror="this.remove()">`;
 const d=await J('data/diseno.json').catch(()=>({})),R=document.documentElement.style;
 const W={'Instrument Serif':'','Syne':':wght@400;600','Libre Baskerville':':wght@400;700'};
 for(const [k,v,fb] of [['fuente_titulos','--fd','sans-serif'],['fuente_texto','--fb','serif']]){const f=d[k];if(!f)continue;const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+f.replace(/ /g,'+')+(W[f]??':wght@300;400;600')+'&display=swap';document.head.append(l);R.setProperty(v,`"${f}",${fb}`)}
@@ -69,7 +74,16 @@ if(+d.tamano_titulos)R.setProperty('--ts',d.tamano_titulos/100);
 
 // REEMPLAZAR: todos los proyectos son marcadores, no obras reales.
 let lang=/^es/i.test(navigator.language)?'es':'en';try{lang=localStorage.lang||lang}catch(e){}
-const D=`Concursos=Competitions\nBRJ Arquitectura del Paisaje=BRJ Landscape Architecture\nProyectos recientes=Recent projects
+const D=`Noticias=News
+Todavía no hay noticias.=No news yet.
+Currículum vitae (PDF)=CV (PDF)
+Correo electrónico=Email
+Enviar consulta=Send enquiry
+Enviando…=Sending…
+Consulta enviada. Gracias.=Enquiry sent. Thank you.
+No se ha podido enviar. Escribe directamente a=It could not be sent. Please write to
+Acepto que mis datos se usen para responder a la consulta. El envío lo gestiona FormSubmit.=I agree to my data being used to answer this enquiry. Delivery is handled by FormSubmit.
+Concursos=Competitions\nBRJ Arquitectura del Paisaje=BRJ Landscape Architecture\nProyectos recientes=Recent projects
 Proyectos=Projects
 Proyecto provisional=Placeholder project
 Estudio=Studio
@@ -131,9 +145,10 @@ const grid=a=>`<div class="grid">${a.map(p=>pl(p)).join('')}</div>`;
 const V={
 inicio:()=>`<div id="hero">${P[0]?pl(P[0],'hero'):''}</div><section><h1>Interiores, paisaje y ciudad</h1><p data-no>${TEXTOS[lang].presentacion}</p></section><div id="map" aria-label="Mapa de proyectos"></div><section><h2>Proyectos recientes</h2>${grid(P.slice(0,6))}</section>`,
 proyectos:()=>`<section><h2>Proyectos</h2><div class="row">${C.map((c,i)=>`<button data-c="${i}" aria-pressed="${on.has(i)}">${c}</button>`).join('')}</div>${grid(P.filter(p=>!on.size||p.cs.some(c=>on.has(c))))}</section>`,
-estudio:()=>{const x=TEXTOS[lang],par=t=>t.split('\n\n').map(q=>`<p>${q}</p><br>`).join('');return `<section class="two"><div><h2>Estudio</h2><div data-no><p>${x.presentacion}</p><br>${par(x.estudio)}${par(x.filosofia)}</div></div><div><div class="pl" style="--img:url(img/equipo.jpg);--c:var(--stone);--p:50% 40%"></div><div data-no><h3>${x.nombre}, ${x.cargo}</h3><p>${x.bio}</p></div></div></section>`},
+estudio:()=>{const x=TEXTOS[lang];return `<section><h2>Estudio</h2><div data-no>${[x.presentacion,x.estudio,x.filosofia].map(t=>par(esc(t))).join('')}</div></section><section><h2>Equipo</h2><div class="team">${EQ.filter(m=>!m.oculto).map(m=>`<article>${m.foto?img(m.foto):''}<div data-no><h3>${esc(m.nombre)}</h3><p><b>${L(m,'cargo')}</b></p>${par(L(m,'biografia'))}</div>${m.cv?`<a class="cv" href="${encodeURI(m.cv)}" target="_blank" rel="noopener">Currículum vitae (PDF)</a>`:''}</article>`).join('')}</div></section>`},
+noticias:()=>{const n=NEWS.filter(x=>!x.oculto).sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));return `<section class="news"><h2>Noticias</h2>${n.length?n.map(x=>`<article data-no><small>${x.fecha?new Date(x.fecha).toLocaleDateString(lang,{day:'numeric',month:'long',year:'numeric'}):''}</small><h3>${L(x,'titulo')}</h3>${par(L(x,'texto'))}${(x.imagenes||[]).map(img).join('')}${/^https?:/.test(x.enlace||'')?`<a href="${esc(x.enlace)}" target="_blank" rel="noopener">${esc(x.enlace)}</a>`:''}</article>`).join(''):'<p>Todavía no hay noticias.</p>'}</section>`},
 servicios:()=>`<section><h2>Servicios</h2><ul data-no>${SERV.map(x=>`<li>${(lang==='en'&&x.titulo_en)||x.titulo}<small>${(lang==='en'&&x.descripcion_en)||x.descripcion||''}</small></li>`).join('')}</ul></section>`,
-contacto:()=>`<section class="two"><div><h2>Contacto</h2><p data-no><a href="mailto:${CONTACTO.correo}">${CONTACTO.correo}</a><br><a href="tel:${CONTACTO.telefono.replace(/ /g,'')}">${CONTACTO.telefono}</a><br><a href="${CONTACTO.linkedin}" target="_blank" rel="noopener">LinkedIn</a></p></div><form id="f"><input name="n" placeholder="Nombre" aria-label="Nombre" required><textarea name="m" rows="5" placeholder="Consulta o propuesta" aria-label="Mensaje" required></textarea><button>Abrir en mi correo</button></form></section>`};
+contacto:()=>`<section class="two"><div><h2>Contacto</h2><p data-no><a href="mailto:${CONTACTO.correo}">${CONTACTO.correo}</a><br><a href="tel:${CONTACTO.telefono.replace(/ /g,'')}">${CONTACTO.telefono}</a><br><a href="${CONTACTO.linkedin}" target="_blank" rel="noopener">LinkedIn</a></p></div><form id="f"><input name="nombre" placeholder="Nombre" aria-label="Nombre" required><input name="email" type="email" placeholder="Correo electrónico" aria-label="Correo electrónico" required><textarea name="mensaje" rows="5" placeholder="Consulta o propuesta" aria-label="Consulta o propuesta" required></textarea><input name="_honey" tabindex="-1" autocomplete="off" style="display:none"><label class="ok"><input type="checkbox" required> <span>Acepto que mis datos se usen para responder a la consulta. El envío lo gestiona FormSubmit.</span></label><button>Enviar consulta</button><p id="st" role="status"></p></form></section>`};
 const ficha=p=>`${pl(p,'hero')}<section class="two"><div><h2>${p.t}</h2><div data-no>${((lang==='en'&&p.descripcion_en)||p.descripcion||'').split('\n').filter(Boolean).map(q=>`<p>${q.replace(/</g,'&lt;')}</p><br>`).join('')}</div></div><ul>${['Ubicación','Año','Superficie','Cliente','Equipo'].map(k=>`<li><small>${k}: ${(k==='Ubicación'?p.lugar:k==='Año'?p.anio:'')||{Superficie:p.superficie,Cliente:p.cliente,Equipo:p.equipo}[k]||'pendiente'}</small></li>`).join('')}</ul></section><section><h2>Planos y galería</h2><div class="two">${(p.galeria&&p.galeria.length?p.galeria:Array.from({length:30},(_,i)=>`img/${p.k}-${i+1}.jpg`)).map(x=>`<img src="${encodeURI(x)}" alt="" onerror="this.remove()">`).join('')}</div></section>`;
 function render(){clearInterval(timer);chart&&chart.dispose();chart=null;const h=location.hash.slice(1)||'inicio',p=P.find(q=>q.id===h);$('#app').innerHTML=p?ficha(p):(V[h]||V.inicio)();idioma();if($('#map'))mapa();
 if($('#hero')&&P.length&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let i=0;timer=setInterval(()=>{const e=$('#hero');if(!e.matches(':hover')){e.innerHTML=pl(P[i=(i+1)%Math.min(3,P.length)],'hero');idioma()}},6000)}}
@@ -141,7 +156,8 @@ function mapa(){if(!window.echarts)return;const s=getComputedStyle(document.docu
 chart.setOption({tooltip:{backgroundColor:v('--ink'),textStyle:{color:v('--bg')},formatter:o=>o.data&&o.data.p?`<div style="width:170px;height:100px;background:url(${o.data.p.portada}) center/cover ${o.data.p.col}"></div>${tr(o.data.p.t)}<br>${tr(o.data.p.cs.map(c=>C[c]).join(', '))}`:''},geo:{map:'world',roam:true,scaleLimit:{min:1,max:200},itemStyle:{areaColor:v('--land'),borderColor:v('--bg')},emphasis:{itemStyle:{areaColor:v('--sand')},label:{show:false}}},series:[{type:'scatter',coordinateSystem:'geo',symbolSize:16,itemStyle:{color:v('--ink'),borderColor:v('--bg'),borderWidth:3},data:P.filter(p=>p.x!=null&&p.y!=null).map(p=>({value:[p.x,p.y],p}))}]});
 chart.on('click',o=>{if(o.data&&o.data.p)location.hash=o.data.p.id})}
 addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){const i=+b.dataset.c;on.has(i)?on.delete(i):on.add(i);render()}});
-addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);location.href=`mailto:${CONTACTO.correo}?subject=${encodeURIComponent('Consulta de '+d.get('n'))}&body=${encodeURIComponent(d.get('m'))}`});
+addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button'),st=f.querySelector('#st');b.disabled=true;st.textContent=tr('Enviando…');
+try{const q=Object.fromEntries(new FormData(f));q._subject='Consulta web de '+q.nombre;const res=await fetch('https://formsubmit.co/ajax/'+CONTACTO.correo,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(q)});const j=await res.json();if(!res.ok||String(j.success)!=='true')throw 0;f.reset();st.textContent=tr('Consulta enviada. Gracias.')}catch(_){st.textContent=tr('No se ha podido enviar. Escribe directamente a')+' '+CONTACTO.correo}b.disabled=false});
 addEventListener('hashchange',()=>{render();scrollTo(0,0)});addEventListener('resize',()=>chart&&chart.resize());render();
 })();
 </script></body></html>
